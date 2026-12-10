@@ -1,0 +1,54 @@
+<UserControl x:Class="V85Heroes.App.Views.GameView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Top">
+            <TextBlock Text="Omgång" Style="{StaticResource H1}" />
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                <ComboBox x:Name="GamePicker" MinWidth="360" SelectionChanged="GamePicker_SelectionChanged" />
+                <Button Content="⟳  Hämta igen" Click="Refresh_Click" Margin="8,0,0,0" />
+            </StackPanel>
+            <TextBlock x:Name="StatusText" Foreground="{StaticResource AccentBrush}" FontSize="16" />
+            <TextBlock x:Name="PayoutText" Style="{StaticResource Muted}" Margin="0,4,0,12" TextWrapping="Wrap" />
+            <TextBlock x:Name="EmptyText" Style="{StaticResource Muted}" TextWrapping="Wrap"
+                       Text="Inga omgångar hämtade ännu. Gå till Översikt och tryck Uppdatera nu." />
+        </StackPanel>
+        <ScrollViewer>
+            <ItemsControl x:Name="LegsList">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Style="{StaticResource Card}">
+                            <StackPanel>
+                                <DockPanel Margin="0,0,0,6">
+                                    <TextBlock DockPanel.Dock="Right" Text="{Binding Winner}" Foreground="{StaticResource GoodBrush}" FontWeight="SemiBold" />
+                                    <TextBlock Text="{Binding Title}" Style="{StaticResource H2}" Margin="0" />
+                                </DockPanel>
+                                <TextBlock Text="{Binding Subtitle}" Style="{StaticResource Muted}" Margin="0,0,0,8" />
+                                <ItemsControl ItemsSource="{Binding Starters}">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Grid Margin="0,2" Opacity="{Binding Opacity}">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="40" />
+                                                    <ColumnDefinition Width="2*" />
+                                                    <ColumnDefinition Width="2*" />
+                                                    <ColumnDefinition Width="80" />
+                                                    <ColumnDefinition Width="90" />
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Text="{Binding Number}" FontWeight="Bold" />
+                                                <TextBlock Grid.Column="1" Text="{Binding Horse}" TextTrimming="CharacterEllipsis" />
+                                                <TextBlock Grid.Column="2" Text="{Binding Driver}" Style="{StaticResource Muted}" TextTrimming="CharacterEllipsis" />
+                                                <TextBlock Grid.Column="3" Text="{Binding Percent}" Style="{StaticResource Muted}" HorizontalAlignment="Right" />
+                                                <TextBlock Grid.Column="4" Text="{Binding Note}" Foreground="{Binding NoteBrush}" HorizontalAlignment="Right" />
+                                            </Grid>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </DockPanel>
+</UserControl>
