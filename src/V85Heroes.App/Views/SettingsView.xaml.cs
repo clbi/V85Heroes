@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using System.Globalization;
+using System.IO;
 using System.Windows;
 using System.Windows.Controls;
 using V85Heroes.Core.Models;
@@ -42,6 +43,18 @@ public partial class SettingsView : UserControl
 
     private static bool TryPrice(string text, out decimal value) =>
         decimal.TryParse(text.Replace('.', ','), NumberStyles.Number, Formatting.Sv, out value) && value > 0;
+
+    private void Csv_Click(object sender, RoutedEventArgs e)
+    {
+        var csv = V85Heroes.Core.Export.CsvExport.Results(
+            AppServices.Store.LoadAllGames(), AppServices.Store.LoadAllCoupons(), AppServices.Store.LoadParticipants());
+        Directory.CreateDirectory(AppServices.Store.ExportsDir);
+        var path = Path.Combine(AppServices.Store.ExportsDir, $"v85heroes-{DateTime.Now:yyyy-MM-dd}.csv");
+        File.WriteAllText(path, csv, new System.Text.UTF8Encoding(true));
+        SavedText.Text = "Exporterad: " + path;
+        if (!App.SmokeTest)
+            Process.Start(new ProcessStartInfo("explorer.exe", $"/select,\"{path}\"") { UseShellExecute = true });
+    }
 
     private void OpenData_Click(object sender, RoutedEventArgs e) =>
         Process.Start(new ProcessStartInfo("explorer.exe", $"\"{AppServices.Store.Root}\"") { UseShellExecute = true });

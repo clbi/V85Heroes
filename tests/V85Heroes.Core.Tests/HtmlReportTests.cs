@@ -49,3 +49,22 @@ public class HtmlReportTests
         Assert.Equal("Gänget-co-statistik-2026-12-10.html", HtmlReport.FileName("Gänget & co", new DateTime(2026, 12, 10)));
     }
 }
+
+public class CsvExportTests
+{
+    [Fact]
+    public void Writes_one_line_per_finished_game_and_participant()
+    {
+        var game = TestData.V85Jagersro();
+        var p = new Participant { Name = "Anna; \"A\"" };
+        var c = new Coupon
+        {
+            ParticipantId = p.Id, GameId = game.Id, RowPrice = 0.5m,
+            Legs = new[] { 7, 5, 12, 3, 5, 8, 2, 4 }.Select(n => new List<int> { n }).ToList(),
+        };
+        var lines = V85Heroes.Core.Export.CsvExport.Results(new[] { game }, new[] { c }, new[] { p })
+            .Split(Environment.NewLine, StringSplitOptions.RemoveEmptyEntries);
+        Assert.Equal(2, lines.Length);
+        Assert.Equal("2026-11-21;V85;Jägersro;\"Anna; \"\"A\"\"\";1;0,50;1063,00;1062,50;7;8", lines[1]);
+    }
+}

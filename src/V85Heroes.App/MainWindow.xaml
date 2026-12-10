@@ -3,6 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="V85 Heroes" Height="820" Width="1280" MinHeight="600" MinWidth="960"
         WindowStartupLocation="CenterScreen"
+        Icon="Assets/app.ico"
         Background="{StaticResource WindowBrush}">
     <Grid>
         <Grid.ColumnDefinitions>

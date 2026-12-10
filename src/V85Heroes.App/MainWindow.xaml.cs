@@ -141,6 +141,12 @@ public partial class MainWindow : Window
                 UpdateLayout();
                 Console.WriteLine($"OK: {page}");
             }
+            // Exporterna ska gå att skapa med exempeldata.
+            var html = V85Heroes.Core.Export.HtmlReport.Generate("Röktest", AppServices.Store.LoadAllGames(),
+                AppServices.Store.LoadAllCoupons(), AppServices.Store.LoadParticipants(), DateTimeOffset.Now);
+            var csv = V85Heroes.Core.Export.CsvExport.Results(AppServices.Store.LoadAllGames(),
+                AppServices.Store.LoadAllCoupons(), AppServices.Store.LoadParticipants());
+            if (html.Length < 1000 || csv.Split('\n').Length < 2) throw new InvalidOperationException("Exporten blev tom.");
             Console.WriteLine("Smoke test OK");
             Application.Current.Shutdown(0);
         }

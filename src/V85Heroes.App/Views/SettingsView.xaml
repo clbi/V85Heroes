@@ -49,15 +49,18 @@
                 <StackPanel>
                     <TextBlock Text="Data" Style="{StaticResource H2}" />
                     <TextBlock x:Name="DataPathText" Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,8" />
+                    <TextBlock Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,8"
+                               Text="Ta backup genom att kopiera datamappen. Vill gänget dela data via t.ex. OneDrive: låt bara en person ha appen öppen åt gången." />
                     <StackPanel Orientation="Horizontal">
                         <Button Content="Öppna datamappen" Click="OpenData_Click" />
+                        <Button Content="Exportera till CSV" Click="Csv_Click" ToolTip="Alla avgjorda spel per deltagare, för Excel" />
                     </StackPanel>
                 </StackPanel>
             </Border>
 
             <StackPanel Orientation="Horizontal" Margin="0,4,0,24">
                 <Button Content="Spara" Style="{StaticResource PrimaryButton}" Click="Save_Click" />
-                <TextBlock x:Name="SavedText" Style="{StaticResource Muted}" VerticalAlignment="Center" />
+                <TextBlock x:Name="SavedText" Style="{StaticResource Muted}" VerticalAlignment="Center" TextWrapping="Wrap" />
             </StackPanel>
         </StackPanel>
     </ScrollViewer>
