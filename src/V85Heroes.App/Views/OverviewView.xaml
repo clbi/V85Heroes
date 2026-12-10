@@ -15,6 +15,56 @@
                 <StackPanel>
                     <TextBlock x:Name="GameTitle" Style="{StaticResource H2}" />
                     <TextBlock x:Name="GameStatus" Foreground="{StaticResource AccentBrush}" FontSize="16" Margin="0,0,0,12" />
+
+                    <TextBlock Text="Topplista" FontSize="16" FontWeight="SemiBold" Margin="0,4,0,6" />
+                    <TextBlock x:Name="NoCouponsText" Style="{StaticResource Muted}" Margin="0,0,0,12"
+                               Text="Inga rader på den här omgången ännu. Lägg in dem under Lägg in rad." />
+                    <ItemsControl x:Name="BoardList" Margin="0,0,0,16">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Background="{StaticResource CardAltBrush}" CornerRadius="8" Padding="12,8" Margin="0,0,0,6">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="34" />
+                                            <ColumnDefinition Width="180" />
+                                            <ColumnDefinition Width="110" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="150" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="{Binding Rank}" FontSize="18" FontWeight="Bold" Foreground="{StaticResource MutedBrush}" VerticalAlignment="Center" />
+                                        <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                                            <Ellipse Width="12" Height="12" Fill="{Binding Brush}" Margin="0,0,8,0" />
+                                            <StackPanel>
+                                                <TextBlock Text="{Binding Name}" FontWeight="SemiBold" FontSize="15" />
+                                                <TextBlock Text="{Binding Stake}" Style="{StaticResource Muted}" />
+                                            </StackPanel>
+                                        </StackPanel>
+                                        <TextBlock Grid.Column="2" Text="{Binding CorrectText}" FontSize="20" FontWeight="Bold" Foreground="{Binding CorrectBrush}" VerticalAlignment="Center" />
+                                        <ItemsControl Grid.Column="3" ItemsSource="{Binding Legs}" VerticalAlignment="Center">
+                                            <ItemsControl.ItemsPanel>
+                                                <ItemsPanelTemplate>
+                                                    <StackPanel Orientation="Horizontal" />
+                                                </ItemsPanelTemplate>
+                                            </ItemsControl.ItemsPanel>
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate>
+                                                    <Border Width="26" Height="26" CornerRadius="13" Background="{Binding Brush}" Margin="0,0,4,0" ToolTip="{Binding Tip}">
+                                                        <TextBlock Text="{Binding Text}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="12" FontWeight="Bold" Foreground="#0F172A" />
+                                                    </Border>
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                        <StackPanel Grid.Column="4" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                            <TextBlock Text="{Binding WinText}" FontSize="16" FontWeight="SemiBold" Foreground="{Binding WinBrush}" HorizontalAlignment="Right" />
+                                            <TextBlock Text="{Binding NetText}" Style="{StaticResource Muted}" HorizontalAlignment="Right" />
+                                        </StackPanel>
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+
+                    <TextBlock Text="Avdelningar" FontSize="16" FontWeight="SemiBold" Margin="0,4,0,6" />
                     <ItemsControl x:Name="LegsList">
                         <ItemsControl.ItemTemplate>
                             <DataTemplate>
@@ -25,8 +75,10 @@
                                             <ColumnDefinition Width="80" />
                                             <ColumnDefinition Width="70" />
                                             <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
                                         </Grid.ColumnDefinitions>
                                         <TextBlock Text="{Binding Leg}" FontWeight="SemiBold" />
+                                        <TextBlock Grid.Column="4" Text="{Binding Hitters}" Style="{StaticResource Muted}" />
                                         <TextBlock Grid.Column="1" Text="{Binding Race}" Style="{StaticResource Muted}" />
                                         <TextBlock Grid.Column="2" Text="{Binding Time}" Style="{StaticResource Muted}" />
                                         <TextBlock Grid.Column="3" Text="{Binding Winner}" />

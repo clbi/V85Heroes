@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--alt:#273449;--border:#334155;--text:#e2e8f0;--muted:#94a3b8;--accent:#f59e0b;--good:#22c55e;--bad:#ef4444}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px}
+h1{margin:0;font-size:28px}
+h1 span{color:var(--accent)}
+h2{margin:0 0 12px;font-size:18px}
+.muted{color:var(--muted);font-size:13px}
+select{background:var(--alt);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font:inherit}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:12px}
+.tile .v{font-size:26px;font-weight:700;margin-top:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px 6px;text-align:right;border-top:1px solid var(--border);white-space:nowrap}
+th{color:var(--muted);font-weight:500;font-size:13px;cursor:pointer;user-select:none;border-top:none}
+th:hover{color:var(--text)}
+th.sorted::after{content:" ▾"}
+th.sorted.asc::after{content:" ▴"}
+td:nth-child(2),th:nth-child(2){text-align:left}
+td:first-child,th:first-child{text-align:left;color:var(--muted);width:28px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+.tablewrap{overflow-x:auto}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--muted);font-size:11px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}
+.legend span{cursor:pointer;font-size:13px;user-select:none}
+.legend span.off{opacity:.35}
+.tip{position:fixed;pointer-events:none;background:#020617;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:13px;display:none;z-index:9;white-space:nowrap}
+.game{border-top:1px solid var(--border);padding:10px 0}
+.game:first-of-type{border-top:none}
+.game b{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{background:var(--alt);border-radius:999px;padding:3px 10px;font-size:13px}
+footer{margin-top:24px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>🏇 <span>__GROUP__</span></h1>
+    <div class="muted">Statistik skapad __GENERATED__ med V85 Heroes</div>
+  </div>
+  <label class="muted">Period<br><select id="period"></select></label>
+</header>
+
+<div id="static">__STATIC__</div>
+
+<div id="app" style="display:none">
+  <div class="tiles" id="tiles"></div>
+  <div class="grid2">
+    <div class="card"><h2>Netto per deltagare</h2><div id="bars"></div></div>
+    <div class="card"><h2>Netto över tid</h2><div id="line"></div><div class="legend" id="legend"></div></div>
+  </div>
+  <div class="card"><h2>Topplista</h2><div class="tablewrap"><table id="table"></table></div></div>
+  <div class="card"><h2>Månad för månad</h2><div class="tablewrap"><table id="months"></table></div></div>
+  <div class="card"><h2>Omgångar</h2><div id="games"></div></div>
+</div>
+<footer class="muted">Data från ATG. Vinster räknade på inlagda rader.</footer>
+</div>
+<div class="tip" id="tip"></div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(function(){
+"use strict";
+var D = JSON.parse(document.getElementById("data").textContent);
+var people = {}; D.participants.forEach(function(p){ people[p.id] = p; });
+var months = ["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"];
+var hidden = {};
+var sortKey = "net", sortAsc = false;
+
+function kr(v){ return v.toLocaleString("sv-SE",{maximumFractionDigits:2}) + " kr"; }
+function signed(v){ return (v>0?"+":"") + kr(v); }
+function cls(v){ return v>0?"pos":v<0?"neg":""; }
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];}); }
+function dateText(d){ var p=d.split("-"); return (+p[2]) + " " + months[+p[1]-1].slice(0,3); }
+function longDate(d){ var p=d.split("-"); return (+p[2]) + " " + months[+p[1]-1] + " " + p[0]; }
+
+// Perioder
+var sel = document.getElementById("period");
+var keys = {};
+D.results.forEach(function(r){ keys[r.date.slice(0,7)] = 1; });
+var monthKeys = Object.keys(keys).sort().reverse();
+var years = monthKeys.map(function(k){return k.slice(0,4);}).filter(function(y,i,a){return a.indexOf(y)===i;});
+function opt(v,t){ var o=document.createElement("option"); o.value=v; o.textContent=t; sel.appendChild(o); }
+opt("all","All tid");
+years.forEach(function(y){
+  opt(y,"Hela "+y);
+  monthKeys.filter(function(k){return k.slice(0,4)===y;}).forEach(function(k){ opt(k,"  "+months[+k.slice(5)-1]+" "+y); });
+});
+sel.onchange = render;
+
+function filtered(){
+  var v = sel.value;
+  return D.results.filter(function(r){ return v==="all" || r.date.indexOf(v)===0; });
+}
+
+function stats(rs){
+  var by = {};
+  D.participants.forEach(function(p){ by[p.id] = {p:p,games:0,rows:0,cost:0,win:0,correct:0,best:0,big:0,all:0,wins:0}; });
+  rs.forEach(function(r){
+    var s = by[r.p]; if(!s) return;
+    s.games++; s.rows+=r.rows; s.cost+=r.cost; s.win+=r.win; s.correct+=r.correct;
+    s.best=Math.max(s.best,r.correct); s.big=Math.max(s.big,r.win);
+    if(r.correct===r.legs) s.all++; if(r.win>0) s.wins++;
+  });
+  return Object.keys(by).map(function(k){
+    var s=by[k]; s.net=s.win-s.cost; s.ret=s.cost?s.win/s.cost*100:null; s.avg=s.games?s.correct/s.games:0; return s;
+  }).filter(function(s){ return s.games>0 || s.p.active; });
+}
+
+function render(){
+  var rs = filtered();
+  var st = stats(rs);
+  var played = st.filter(function(s){return s.games>0;});
+  var cost=0, win=0; rs.forEach(function(r){cost+=r.cost; win+=r.win;});
+  var gameIds = {}; rs.forEach(function(r){gameIds[r.game]=1;});
+  var best = rs.filter(function(r){return r.win>0;}).sort(function(a,b){return b.win-a.win;})[0];
+  var leader = played.slice().sort(function(a,b){return b.net-a.net;})[0];
+
+  document.getElementById("tiles").innerHTML = [
+    ["Insats", kr(cost), Object.keys(gameIds).length+" omgångar", ""],
+    ["Vinst", kr(win), sel.options[sel.selectedIndex].text.trim(), ""],
+    ["Netto", signed(win-cost), "hela gänget", cls(win-cost)],
+    ["Största vinst", best?kr(best.win):"–", best?esc(people[best.p].name)+", "+dateText(best.date):"", ""],
+    ["Ledare", leader?esc(leader.p.name):"–", leader?signed(leader.net):"", ""]
+  ].map(function(t){ return '<div class="card tile"><div class="muted">'+t[0]+'</div><div class="v '+t[3]+'">'+t[1]+'</div><div class="muted">'+t[2]+'</div></div>'; }).join("");
+
+  bars(played);
+  line(rs, played);
+  table(st);
+  monthTable(rs);
+  games(rs);
+}
+
+function bars(st){
+  var el = document.getElementById("bars");
+  if(!st.length){ el.innerHTML='<p class="muted">Ingen data för perioden.</p>'; return; }
+  st = st.slice().sort(function(a,b){return b.net-a.net;});
+  var W=520, rowH=34, L=110, R=100, H=st.length*rowH+6;
+  var min=Math.min(0,Math.min.apply(null,st.map(function(s){return s.net;})));
+  var max=Math.max(0,Math.max.apply(null,st.map(function(s){return s.net;})));
+  if(max===min) max=min+1;
+  function x(v){ return L+(v-min)/(max-min)*(W-L-R); }
+  var svg='<svg viewBox="0 0 '+W+' '+H+'">';
+  st.forEach(function(s,i){
+    var y=i*rowH+4, a=Math.min(x(0),x(s.net)), b=Math.max(x(0),x(s.net));
+    svg+='<text x="0" y="'+(y+18)+'" style="fill:#e2e8f0;font-size:13px">'+esc(s.p.name)+'</text>';
+    svg+='<rect data-tip="'+esc(esc(s.p.name)+': '+signed(s.net)+' ('+s.games+' omg)')+'" x="'+a+'" y="'+(y+3)+'" width="'+Math.max(2,b-a)+'" height="'+(rowH-14)+'" rx="3" fill="'+s.p.color+'"/>';
+    svg+='<text x="'+(W-R+8)+'" y="'+(y+18)+'" class="'+cls(s.net)+'" style="font-size:13px;fill:'+(s.net>=0?'#22c55e':'#ef4444')+'">'+signed(s.net)+'</text>';
+  });
+  svg+='<line x1="'+x(0)+'" x2="'+x(0)+'" y1="0" y2="'+H+'" stroke="#64748b"/></svg>';
+  el.innerHTML=svg;
+}
+
+function line(rs, st){
+  var el=document.getElementById("line"), lg=document.getElementById("legend");
+  var gs={}; rs.forEach(function(r){ (gs[r.date+"|"+r.game]=gs[r.date+"|"+r.game]||[]).push(r); });
+  var keys=Object.keys(gs).sort();
+  if(!keys.length || !st.length){ el.innerHTML='<p class="muted">Ingen data för perioden.</p>'; lg.innerHTML=""; return; }
+  var run={}, series={};
+  st.forEach(function(s){ run[s.p.id]=0; series[s.p.id]=[]; });
+  keys.forEach(function(k){
+    gs[k].forEach(function(r){ if(r.p in run) run[r.p]+=r.win-r.cost; });
+    st.forEach(function(s){ series[s.p.id].push(run[s.p.id]); });
+  });
+  var vis=st.filter(function(s){return !hidden[s.p.id];});
+  var all=[0]; vis.forEach(function(s){ all=all.concat(series[s.p.id]); });
+  var min=Math.min.apply(null,all), max=Math.max.apply(null,all); if(max===min){max+=1;min-=1;}
+  var pad=(max-min)*.08; min-=pad; max+=pad;
+  var W=520,H=280,L=64,R=10,T=10,B=28;
+  function X(i){ return keys.length<2 ? (L+W-R)/2 : L+i*(W-L-R)/(keys.length-1); }
+  function Y(v){ return T+(max-v)/(max-min)*(H-T-B); }
+  var svg='<svg viewBox="0 0 '+W+' '+H+'">';
+  for(var g=0; g<=4; g++){ var v=min+(max-min)*g/4; svg+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#334155"/><text x="'+(L-6)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+Math.round(v).toLocaleString("sv-SE")+'</text>'; }
+  svg+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="#64748b" stroke-width="1.5"/>';
+  var step=Math.max(1,Math.ceil(keys.length/7));
+  keys.forEach(function(k,i){ if(i%step===0) svg+='<text x="'+X(i)+'" y="'+(H-8)+'" text-anchor="middle">'+dateText(k.split("|")[0])+'</text>'; });
+  vis.forEach(function(s){
+    var pts=series[s.p.id].map(function(v,i){return X(i)+","+Y(v);}).join(" ");
+    svg+='<polyline points="'+pts+'" fill="none" stroke="'+s.p.color+'" stroke-width="2.5" stroke-linejoin="round"/>';
+    series[s.p.id].forEach(function(v,i){ svg+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="3" fill="'+s.p.color+'"/>'; });
+  });
+  keys.forEach(function(k,i){
+    var lines=vis.slice().sort(function(a,b){return series[b.p.id][i]-series[a.p.id][i];}).map(function(s){return esc(s.p.name)+": "+signed(series[s.p.id][i]);});
+    var gm=gs[k][0];
+    var w=keys.length<2?(W-L-R):(W-L-R)/(keys.length-1);
+    svg+='<rect data-tip="'+esc(esc(gm.type+" "+longDate(gm.date)+" "+gm.track)+'<br>'+lines.join("<br>"))+'" x="'+(X(i)-w/2)+'" y="'+T+'" width="'+w+'" height="'+(H-T-B)+'" fill="transparent"/>';
+  });
+  el.innerHTML=svg+'</svg>';
+  lg.innerHTML=st.map(function(s){ return '<span data-id="'+s.p.id+'" class="'+(hidden[s.p.id]?"off":"")+'"><i class="dot" style="background:'+s.p.color+'"></i>'+esc(s.p.name)+'</span>'; }).join("");
+  Array.prototype.forEach.call(lg.children,function(c){ c.onclick=function(){ var id=c.getAttribute("data-id"); hidden[id]=!hidden[id]; render(); }; });
+}
+
+function table(st){
+  var cols=[["#",null],["Deltagare","name"],["Omgångar","games"],["Insats","cost"],["Vinst","win"],["Netto","net"],["Återbet.","ret"],["Snitt rätt","avg"],["Bästa","best"],["Största vinst","big"]];
+  st=st.slice().sort(function(a,b){
+    var va=sortKey==="name"?a.p.name.toLowerCase():(a[sortKey]===null?-1:a[sortKey]);
+    var vb=sortKey==="name"?b.p.name.toLowerCase():(b[sortKey]===null?-1:b[sortKey]);
+    return (va<vb?-1:va>vb?1:0)*(sortAsc?1:-1);
+  });
+  var h='<tr>'+cols.map(function(c){ return '<th data-k="'+(c[1]||"")+'" class="'+(c[1]===sortKey?"sorted"+(sortAsc?" asc":""):"")+'">'+c[0]+'</th>'; }).join("")+'</tr>';
+  st.forEach(function(s,i){
+    h+='<tr><td>'+(i+1)+'</td><td><i class="dot" style="background:'+s.p.color+'"></i><b>'+esc(s.p.name)+'</b></td><td>'+s.games+'</td><td>'+kr(s.cost)+'</td><td>'+kr(s.win)+'</td><td class="'+cls(s.net)+'"><b>'+signed(s.net)+'</b></td><td>'+(s.ret===null?"–":Math.round(s.ret)+" %")+'</td><td>'+(s.games?s.avg.toLocaleString("sv-SE",{minimumFractionDigits:1,maximumFractionDigits:1}):"–")+'</td><td>'+(s.games?s.best+" rätt":"–")+'</td><td>'+(s.big?kr(s.big):"–")+'</td></tr>';
+  });
+  var t=document.getElementById("table"); t.innerHTML=h;
+  Array.prototype.forEach.call(t.querySelectorAll("th"),function(th){ var k=th.getAttribute("data-k"); if(!k) return; th.onclick=function(){ if(sortKey===k) sortAsc=!sortAsc; else { sortKey=k; sortAsc=k==="name"; } table(st); }; });
+}
+
+function monthTable(rs){
+  var ms={}; rs.forEach(function(r){ var k=r.date.slice(0,7); ms[k]=ms[k]||{}; var m=ms[k][r.p]=ms[k][r.p]||{cost:0,win:0}; m.cost+=r.cost; m.win+=r.win; });
+  var ks=Object.keys(ms).sort().reverse();
+  var ps=D.participants.filter(function(p){ return ks.some(function(k){return ms[k][p.id];}); });
+  var t=document.getElementById("months");
+  if(!ks.length){ t.innerHTML='<tr><td class="muted">Ingen data för perioden.</td></tr>'; return; }
+  var h='<tr><th></th><th>Månad</th>'+ps.map(function(p){return '<th><i class="dot" style="background:'+p.color+'"></i>'+esc(p.name)+'</th>';}).join("")+'</tr>';
+  ks.forEach(function(k){
+    h+='<tr><td></td><td>'+months[+k.slice(5)-1]+' '+k.slice(0,4)+'</td>'+ps.map(function(p){ var m=ms[k][p.id]; if(!m) return '<td class="muted">–</td>'; var n=m.win-m.cost; return '<td class="'+cls(n)+'" title="Insats '+kr(m.cost)+', vinst '+kr(m.win)+'">'+signed(n)+'</td>'; }).join("")+'</tr>';
+  });
+  t.innerHTML=h;
+}
+
+function games(rs){
+  var gs={}; rs.forEach(function(r){ (gs[r.game]=gs[r.game]||[]).push(r); });
+  var ids=Object.keys(gs).sort(function(a,b){ return gs[b][0].date<gs[a][0].date?-1:1; });
+  var el=document.getElementById("games");
+  if(!ids.length){ el.innerHTML='<p class="muted">Inga avgjorda omgångar i perioden.</p>'; return; }
+  el.innerHTML=ids.map(function(id){
+    var r0=gs[id][0], g=D.games[id]||{};
+    var pay=g.payouts?Object.keys(g.payouts).sort().reverse().map(function(k){return k+" rätt "+kr(g.payouts[k]);}).join(" · "):"";
+    var chips=gs[id].slice().sort(function(a,b){return b.correct-a.correct||b.win-a.win;}).map(function(r){
+      return '<span class="chip"><i class="dot" style="background:'+people[r.p].color+'"></i>'+esc(people[r.p].name)+': '+r.correct+' rätt · '+kr(r.cost)+' → <b class="'+(r.win>0?"pos":"")+'">'+kr(r.win)+'</b></span>';
+    }).join("");
+    return '<div class="game"><b>'+esc(r0.type)+' '+longDate(r0.date)+'</b> · '+esc(r0.track)+'<div class="muted">'+(g.winners?"Rätt rad: "+g.winners.join("-")+" · ":"")+pay+'</div><div class="chips">'+chips+'</div></div>';
+  }).join("");
+}
+
+// Tooltips
+var tip=document.getElementById("tip");
+document.addEventListener("mousemove",function(e){
+  var t=e.target.closest?e.target.closest("[data-tip]"):null;
+  if(!t){ tip.style.display="none"; return; }
+  tip.innerHTML=t.getAttribute("data-tip"); tip.style.display="block";
+  var x=e.clientX+14, y=e.clientY+14;
+  if(x+tip.offsetWidth>innerWidth-8) x=e.clientX-tip.offsetWidth-14;
+  if(y+tip.offsetHeight>innerHeight-8) y=e.clientY-tip.offsetHeight-14;
+  tip.style.left=x+"px"; tip.style.top=y+"px";
+});
+
+document.getElementById("static").style.display="none";
+document.getElementById("app").style.display="block";
+render();
+})();
+</script>
+</body>
+</html>

@@ -14,7 +14,7 @@ public partial class MainWindow : Window
         ["game"] = () => new GameView(),
         ["coupon"] = () => new CouponView(),
         ["participants"] = () => new ParticipantsView(),
-        ["stats"] = () => new PlaceholderView("Statistik", "Månads- och årsstatistik med grafer. Kommer i en senare version."),
+        ["stats"] = () => new StatsView(),
         ["settings"] = () => new SettingsView(),
     };
 
@@ -70,7 +70,12 @@ public partial class MainWindow : Window
     {
         UpdateLiveText();
         if (_syncing || !AppServices.Settings.PollingEnabled) return;
-        if (AppServices.Games.LiveGames().Count == 0) return;
+        if (AppServices.Games.LiveGames().Count == 0)
+        {
+            // Inget pågår: uppdatera bara nedräkningen på översikten.
+            if (CurrentPage == "overview") AppServices.NotifyDataChanged();
+            return;
+        }
         _syncing = true;
         try
         {
