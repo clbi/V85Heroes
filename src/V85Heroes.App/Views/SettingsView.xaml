@@ -1,0 +1,64 @@
+<UserControl x:Class="V85Heroes.App.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer>
+        <StackPanel MaxWidth="640" HorizontalAlignment="Left">
+            <TextBlock Text="Inställningar" Style="{StaticResource H1}" />
+
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Gänget" Style="{StaticResource H2}" />
+                    <TextBlock Text="Namn som visas i appen och i statistiken" Style="{StaticResource Muted}" />
+                    <TextBox x:Name="GroupNameBox" Margin="0,4,0,0" />
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Spelformer och radpris" Style="{StaticResource H2}" />
+                    <TextBlock Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,8"
+                               Text="ATG pausade V85 i november 2026 och V75 är tillbaka på lördagar. Appen följer de spelformer som är ikryssade." />
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="120" />
+                            <ColumnDefinition Width="140" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <CheckBox x:Name="V75Check" Content="V75" VerticalAlignment="Center" />
+                        <TextBox x:Name="V75PriceBox" Grid.Column="1" Margin="0,4" />
+                        <TextBlock Grid.Column="2" Text="kr per rad (ATG: 0,60)" Style="{StaticResource Muted}" VerticalAlignment="Center" Margin="8,0" />
+                        <CheckBox x:Name="V85Check" Grid.Row="1" Content="V85" VerticalAlignment="Center" />
+                        <TextBox x:Name="V85PriceBox" Grid.Row="1" Grid.Column="1" Margin="0,4" />
+                        <TextBlock Grid.Row="1" Grid.Column="2" Text="kr per rad (ATG: 0,50)" Style="{StaticResource Muted}" VerticalAlignment="Center" Margin="8,0" />
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Resultat" Style="{StaticResource H2}" />
+                    <CheckBox x:Name="PollingCheck" Content="Hämta resultat varje minut medan en omgång pågår" />
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Data" Style="{StaticResource H2}" />
+                    <TextBlock x:Name="DataPathText" Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,8" />
+                    <StackPanel Orientation="Horizontal">
+                        <Button Content="Öppna datamappen" Click="OpenData_Click" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <StackPanel Orientation="Horizontal" Margin="0,4,0,24">
+                <Button Content="Spara" Style="{StaticResource PrimaryButton}" Click="Save_Click" />
+                <TextBlock x:Name="SavedText" Style="{StaticResource Muted}" VerticalAlignment="Center" />
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

@@ -1,0 +1,2902 @@
+{
+ "@type": ".Game",
+ "id": "V75_2026-12-12_33_5",
+ "status": "bettable",
+ "pools": {
+  "V75": {
+   "@type": ".MarkingBetPool",
+   "id": "V75_2026-12-12_33_5",
+   "status": "bettable",
+   "timestamp": "2026-12-10 08:19:30",
+   "turnover": 96772100,
+   "addOns": [
+    "boost"
+   ],
+   "betType": "V75",
+   "harry": false,
+   "systemCount": 14341,
+   "payouts": {
+    "5": 24824400,
+    "6": 12412200,
+    "7": 25665100
+   }
+  }
+ },
+ "races": [
+  {
+   "id": "2026-12-12_33_5",
+   "name": "Reko Skogsmaskiner - STL Klass II (Försök 10 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-12-12",
+   "number": 5,
+   "startTime": "2026-12-12T15:00:00",
+   "scheduledStartTime": "2026-12-12T15:00:00",
+   "track": {
+    "id": 33,
+    "name": "Östersund"
+   },
+   "status": "upcoming",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-12-12_33_5",
+     "status": "bettable",
+     "timestamp": "2026-12-10 08:16:45",
+     "turnover": 230800,
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 784968,
+      "name": "Roosevelt"
+     },
+     "driver": {
+      "firstName": "Marcus",
+      "lastName": "Lilius",
+      "shortName": "Lil Ma"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1966
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 453,
+       "maxOdds": 453
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 267,
+       "trend": -0.011939211075662688
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 786779,
+      "name": "Midnight Madness"
+     },
+     "driver": {
+      "firstName": "Rikard N",
+      "lastName": "Skoglund",
+      "shortName": "Sko RN"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1179
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 200,
+       "maxOdds": 200
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 826,
+       "trend": 0.03689057111347435
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 783541,
+      "name": "Iulius Zet"
+     },
+     "driver": {
+      "firstName": "Micael",
+      "lastName": "Melander",
+      "shortName": "Mel Mi"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1572
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 994,
+       "maxOdds": 994
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 100,
+       "trend": -0.009526741502225374
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 790411,
+      "name": "Alfred Gratien"
+     },
+     "driver": {
+      "firstName": "Jill",
+      "lastName": "Ivarsson",
+      "shortName": "Iva Ji"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2489
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 254,
+       "maxOdds": 254
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 197,
+       "trend": -0.005944502343534603
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 791579,
+      "name": "Elias K.J."
+     },
+     "driver": {
+      "firstName": "Erik",
+      "lastName": "Braekken",
+      "shortName": "Bra Er"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 847,
+       "maxOdds": 847
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 462,
+       "trend": -0.011381158769545867
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 794393,
+      "name": "Edes Coktail"
+     },
+     "driver": {
+      "firstName": "Ingvar",
+      "lastName": "Nyberg",
+      "shortName": "Nyb In"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 491
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 238,
+       "maxOdds": 238
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 205,
+       "trend": -0.004528822718500136
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 780143,
+      "name": "Järnladyn"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Kihle",
+      "shortName": "Kih He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2268
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 592,
+       "maxOdds": 592
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 128,
+       "trend": -0.010889417464256174
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 792628,
+      "name": "Set it off H.C."
+     },
+     "driver": {
+      "firstName": "Mats E",
+      "lastName": "Djuse",
+      "shortName": "Dju ME"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 209
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 176,
+       "maxOdds": 176
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3898,
+       "trend": 0.05257692622789395
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 794163,
+      "name": "Poetical Trot"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2289
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 635,
+       "maxOdds": 635
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 393,
+       "trend": -0.001744672102091456
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 794628,
+      "name": "Elmoor Face"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1287
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 177,
+       "maxOdds": 177
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2470,
+       "trend": -0.011986345661506942
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 785132,
+      "name": "Luscious Sisu"
+     },
+     "driver": {
+      "firstName": "Susanne H",
+      "lastName": "Osterling",
+      "shortName": "Ost SH"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2552
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 635,
+       "maxOdds": 635
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 77,
+       "trend": -0.004854739060222931
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 12,
+     "horse": {
+      "id": 791885,
+      "name": "Almond Remix"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Svensson",
+      "shortName": "Sve He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2252
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 575,
+       "maxOdds": 575
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 978,
+       "trend": -0.016671886643822117
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12_33_6",
+   "name": "Nordins El - STL Klass I (Försök 10 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-12-12",
+   "number": 6,
+   "startTime": "2026-12-12T15:22:00",
+   "scheduledStartTime": "2026-12-12T15:22:00",
+   "track": {
+    "id": 33,
+    "name": "Östersund"
+   },
+   "status": "upcoming",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-12-12_33_6",
+     "status": "bettable",
+     "timestamp": "2026-12-10 08:16:45",
+     "turnover": 213900,
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 810525,
+      "name": "Ove Schermer"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 253
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 210,
+       "maxOdds": 210
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 338,
+       "trend": -0.0006812554641042814
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 773325,
+      "name": "Vidar Burge"
+     },
+     "driver": {
+      "firstName": "Zeb",
+      "lastName": "Jonasson",
+      "shortName": "Jon Ze"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1969
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 664,
+       "maxOdds": 664
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 173,
+       "trend": -0.011304717441814674
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 790629,
+      "name": "Boba Fett"
+     },
+     "driver": {
+      "firstName": "Marcus",
+      "lastName": "Lilius",
+      "shortName": "Lil Ma"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 2096,
+       "maxOdds": 2096
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 108,
+       "trend": -0.0025981471271610285
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 795204,
+      "name": "Laststarinheaven"
+     },
+     "driver": {
+      "firstName": "Troels",
+      "lastName": "Andersen",
+      "shortName": "And Tr"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 539
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 144,
+       "maxOdds": 144
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 675,
+       "trend": -0.003831033355649202
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 785387,
+      "name": "Satisfiction"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 769
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 383,
+       "maxOdds": 383
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 4887,
+       "trend": 0.013446879848777238
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 781409,
+      "name": "Mastroianni"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1390
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 419,
+       "maxOdds": 419
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 472,
+       "trend": 0.01422363446619148
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 789725,
+      "name": "Global Girlpower"
+     },
+     "driver": {
+      "firstName": "Rikard N",
+      "lastName": "Skoglund",
+      "shortName": "Sko RN"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1048,
+       "maxOdds": 1048
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 165,
+       "trend": -0.009559575079746387
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 772330,
+      "name": "Villiam Avenue"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Kihle",
+      "shortName": "Kih He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 960
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 262,
+       "maxOdds": 262
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1821,
+       "trend": 0.015591658331036123
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 786793,
+      "name": "Supercharged"
+     },
+     "driver": {
+      "firstName": "Mats E",
+      "lastName": "Djuse",
+      "shortName": "Dju ME"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2161
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 499,
+       "maxOdds": 499
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 692,
+       "trend": 0.013648099476233619
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 800784,
+      "name": "Maserati Salt"
+     },
+     "driver": {
+      "firstName": "Paw",
+      "lastName": "Mahony",
+      "shortName": "Mah Pa"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1313
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 220,
+       "maxOdds": 220
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 378,
+       "trend": -0.022313912889378965
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 787209,
+      "name": "Urgent Beat"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Svensson",
+      "shortName": "Sve He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1181
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 209,
+       "maxOdds": 209
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 86,
+       "trend": -0.002939145827590281
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 12,
+     "horse": {
+      "id": 810070,
+      "name": "Moni Debbi"
+     },
+     "driver": {
+      "firstName": "Tomas",
+      "lastName": "Pettersson",
+      "shortName": "Pet To"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 5910
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1581,
+       "maxOdds": 1581
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 204,
+       "trend": -0.0036824849367936043
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12_33_7",
+   "name": "Linson och Allteknik - Sjunga Bests Minne - Stolopp - DubbelCupen, Final i Meeting 7 (STL Kallblodsdivisionen)",
+   "date": "2026-12-12",
+   "number": 7,
+   "startTime": "2026-12-12T15:46:00",
+   "scheduledStartTime": "2026-12-12T15:46:00",
+   "track": {
+    "id": 33,
+    "name": "Östersund"
+   },
+   "status": "upcoming",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-12-12_33_7",
+     "status": "bettable",
+     "timestamp": "2026-12-10 08:16:45",
+     "turnover": 179700,
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 779244,
+      "name": "Vejmo Märta"
+     },
+     "driver": {
+      "firstName": "Thommy",
+      "lastName": "Enberg",
+      "shortName": "Enb Th"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2250
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 785,
+       "maxOdds": 785
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 800,
+       "trend": -0.012933094253416835
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 816015,
+      "name": "Fjellkos Borka"
+     },
+     "driver": {
+      "firstName": "Petter",
+      "lastName": "Lundberg",
+      "shortName": "Lun Pe"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1111
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 872,
+       "maxOdds": 872
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 74,
+       "trend": -0.005204933238804207
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 804679,
+      "name": "Lille Rose G.L."
+     },
+     "driver": {
+      "firstName": "Rikard N",
+      "lastName": "Skoglund",
+      "shortName": "Sko RN"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1578
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 391,
+       "maxOdds": 391
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 175,
+       "trend": -0.0070036346449249675
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 786016,
+      "name": "Mynta V.S."
+     },
+     "driver": {
+      "firstName": "Mats E",
+      "lastName": "Djuse",
+      "shortName": "Dju ME"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 654
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 187,
+       "maxOdds": 187
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 166,
+       "trend": -0.0055428276025050235
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 1,
+     "horse": {
+      "id": 787227,
+      "name": "Hög Decibel"
+     },
+     "driver": {
+      "firstName": "Stig Jarle",
+      "lastName": "Röste",
+      "shortName": "Rös SJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1875
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 128,
+       "maxOdds": 128
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 589,
+       "trend": -0.006553883177754148
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 2,
+     "horse": {
+      "id": 792312,
+      "name": "Pave Faksa T.M."
+     },
+     "driver": {
+      "firstName": "Kristin",
+      "lastName": "Mogset",
+      "shortName": "Mog Kr"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2910
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1607,
+       "maxOdds": 1607
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 43,
+       "trend": -0.0042899999999999995
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 3,
+     "horse": {
+      "id": 800997,
+      "name": "LanglandsBallerina"
+     },
+     "driver": {
+      "firstName": "Tomas",
+      "lastName": "Pettersson",
+      "shortName": "Pet To"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2631
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1881,
+       "maxOdds": 1881
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 265,
+       "trend": -0.008381917365788333
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 4,
+     "horse": {
+      "id": 797571,
+      "name": "Sjö Kosa"
+     },
+     "driver": {
+      "firstName": "Marcus",
+      "lastName": "Lilius",
+      "shortName": "Lil Ma"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 2216,
+       "maxOdds": 2216
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 91,
+       "trend": -0.0010162499507660808
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 5,
+     "horse": {
+      "id": 810221,
+      "name": "Brenne Olivia"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 235
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 220,
+       "maxOdds": 220
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 5702,
+       "trend": -0.009297181062664972
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 1,
+     "horse": {
+      "id": 797970,
+      "name": "Tiras Perla"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2181
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 871,
+       "maxOdds": 871
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 88,
+       "trend": -0.00045992713379810167
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 2,
+     "horse": {
+      "id": 779703,
+      "name": "Guli Stina"
+     },
+     "driver": {
+      "firstName": "Fredrik",
+      "lastName": "Plassen",
+      "shortName": "Pla Fr"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 714
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 187,
+       "maxOdds": 187
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 250,
+       "trend": -0.007108240182756312
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 3,
+     "horse": {
+      "id": 811649,
+      "name": "Åse Fryd"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3289
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1351,
+       "maxOdds": 1351
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 67,
+       "trend": -0.003637190515577613
+      }
+     }
+    },
+    {
+     "number": 13,
+     "postPosition": 4,
+     "horse": {
+      "id": 770561,
+      "name": "Jonases Ninja"
+     },
+     "driver": {
+      "firstName": "Johanna",
+      "lastName": "Stark",
+      "shortName": "Sta Jo"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9057
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1031,
+       "maxOdds": 1031
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 39,
+       "trend": -0.00034454488164165596
+      }
+     }
+    },
+    {
+     "number": 14,
+     "postPosition": 1,
+     "horse": {
+      "id": 771159,
+      "name": "Tekno Tana"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Kihle",
+      "shortName": "Kih He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2730
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 393,
+       "maxOdds": 393
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1570,
+       "trend": 0.07504961912639332
+      }
+     }
+    },
+    {
+     "number": 15,
+     "postPosition": 2,
+     "horse": {
+      "id": 767786,
+      "name": "Ethel"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Svensson",
+      "shortName": "Sve He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 7855
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 2553,
+       "maxOdds": 2553
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 82,
+       "trend": -0.003275995115995115
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12_33_8",
+   "name": "Octowood - Siri Jonssons Minne - STL Stodivisionen (Försök 9 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-12-12",
+   "number": 8,
+   "startTime": "2026-12-12T16:08:00",
+   "scheduledStartTime": "2026-12-12T16:08:00",
+   "track": {
+    "id": 33,
+    "name": "Östersund"
+   },
+   "status": "upcoming",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-12-12_33_8",
+     "status": "bettable",
+     "timestamp": "2026-12-10 08:16:45",
+     "turnover": 202500,
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 794535,
+      "name": "Teaberry"
+     },
+     "driver": {
+      "firstName": "Katrin K",
+      "lastName": "Frick",
+      "shortName": "Fri KK"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 970
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 174,
+       "maxOdds": 174
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 886,
+       "trend": 0.02519089276572284
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 787720,
+      "name": "Lindendale's Iris"
+     },
+     "driver": {
+      "firstName": "Hans",
+      "lastName": "Bergh",
+      "shortName": "Ber Ha"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 9999,
+       "maxOdds": 9999
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 60,
+       "trend": -0.003607763163076438
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 786482,
+      "name": "Långstrumpan"
+     },
+     "driver": {
+      "firstName": "Petter",
+      "lastName": "Lundberg",
+      "shortName": "Lun Pe"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 360
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 174,
+       "maxOdds": 174
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 496,
+       "trend": -0.016746921986374196
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 789637,
+      "name": "Maniac Mom Sisu"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 266
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 151,
+       "maxOdds": 151
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2937,
+       "trend": 0.04724010711613441
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 798149,
+      "name": "First Cookie Dream"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2847
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1070,
+       "maxOdds": 1070
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 111,
+       "trend": -0.004385860670263459
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 794182,
+      "name": "Endearing"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Svensson",
+      "shortName": "Sve He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 6471
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 610,
+       "maxOdds": 610
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 194,
+       "trend": 7.418028590556666e-05
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 786228,
+      "name": "Go Girl Trot"
+     },
+     "driver": {
+      "firstName": "Ida",
+      "lastName": "Olsson",
+      "shortName": "Ols Id"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4506
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 243,
+       "maxOdds": 243
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 109,
+       "trend": -0.006371811916669948
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 793490,
+      "name": "Vamos"
+     },
+     "driver": {
+      "firstName": "Jill",
+      "lastName": "Ivarsson",
+      "shortName": "Iva Ji"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 610,
+       "maxOdds": 610
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 57,
+       "trend": -0.0032183822313235923
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 795322,
+      "name": "Stylish Jog"
+     },
+     "driver": {
+      "firstName": "Kevin",
+      "lastName": "Svedlund",
+      "shortName": "Sve Ke"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 6717,
+       "maxOdds": 6717
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 55,
+       "trend": -0.002694572913795141
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 772200,
+      "name": "Tracy Tribut"
+     },
+     "driver": {
+      "firstName": "Rikard N",
+      "lastName": "Skoglund",
+      "shortName": "Sko RN"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 813,
+       "maxOdds": 813
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 640,
+       "trend": -0.005903125664553227
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 1,
+     "horse": {
+      "id": 785611,
+      "name": "Ziva Bris"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4913
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 610,
+       "maxOdds": 610
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 289,
+       "trend": -0.00961272437285866
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 2,
+     "horse": {
+      "id": 786362,
+      "name": "Virtual Reality"
+     },
+     "driver": {
+      "firstName": "Marcus",
+      "lastName": "Lilius",
+      "shortName": "Lil Ma"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 4913,
+       "maxOdds": 4913
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 128,
+       "trend": 0.0008151833182373103
+      }
+     }
+    },
+    {
+     "number": 13,
+     "postPosition": 3,
+     "horse": {
+      "id": 788164,
+      "name": "O.P.'s Katrin"
+     },
+     "driver": {
+      "firstName": "Mats E",
+      "lastName": "Djuse",
+      "shortName": "Dju ME"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 415
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 348,
+       "maxOdds": 348
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1085,
+       "trend": 0.006619844445319573
+      }
+     }
+    },
+    {
+     "number": 14,
+     "postPosition": 4,
+     "horse": {
+      "id": 791366,
+      "name": "Sparkling Power"
+     },
+     "driver": {
+      "firstName": "Fredrik",
+      "lastName": "Plassen",
+      "shortName": "Pla Fr"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2414
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 405,
+       "maxOdds": 405
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2333,
+       "trend": -0.007450356397432356
+      }
+     }
+    },
+    {
+     "number": 15,
+     "postPosition": 5,
+     "horse": {
+      "id": 779719,
+      "name": "Adora Liss"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Kihle",
+      "shortName": "Kih He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2947
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 2765,
+       "maxOdds": 2765
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 619,
+       "trend": -0.019948688614972628
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12_33_9",
+   "name": "STL Klass III (Försök 10 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-12-12",
+   "number": 9,
+   "startTime": "2026-12-12T16:30:00",
+   "scheduledStartTime": "2026-12-12T16:30:00",
+   "track": {
+    "id": 33,
+    "name": "Östersund"
+   },
+   "status": "upcoming",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-12-12_33_9",
+     "status": "bettable",
+     "timestamp": "2026-12-10 08:16:45",
+     "turnover": 235800,
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 798901,
+      "name": "Nico Silver"
+     },
+     "driver": {
+      "firstName": "Hanna",
+      "lastName": "Forslin",
+      "shortName": "For Ha"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1182
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 495,
+       "maxOdds": 495
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 183,
+       "trend": -0.002842066792690612
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 792833,
+      "name": "Shivers"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Svensson",
+      "shortName": "Sve He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3738
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 2662,
+       "maxOdds": 2662
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 38,
+       "trend": -0.002884820415879017
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 794475,
+      "name": "True Eagle"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3383
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1384,
+       "maxOdds": 1384
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 313,
+       "trend": 0.01693292375551355
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 799761,
+      "name": "Tangelo Lane"
+     },
+     "driver": {
+      "firstName": "Mats E",
+      "lastName": "Djuse",
+      "shortName": "Dju ME"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 285
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 100,
+       "maxOdds": 100
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 6095,
+       "trend": 0.041836880907372365
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 800143,
+      "name": "Tiamo Dejavu"
+     },
+     "driver": {
+      "firstName": "Kevin",
+      "lastName": "Svedlund",
+      "shortName": "Sve Ke"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2364
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 821,
+       "maxOdds": 821
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 145,
+       "trend": -0.005491411468178954
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 799242,
+      "name": "Bransbys Saga"
+     },
+     "driver": {
+      "firstName": "Fredrik",
+      "lastName": "Plassen",
+      "shortName": "Pla Fr"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 767
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 251,
+       "maxOdds": 251
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 78,
+       "trend": 0.0011198235664776294
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 798702,
+      "name": "Clover Club"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 573
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 338,
+       "maxOdds": 338
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1449,
+       "trend": -0.006628103339634539
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 797222,
+      "name": "Philip La Roque"
+     },
+     "driver": {
+      "firstName": "Rikard N",
+      "lastName": "Skoglund",
+      "shortName": "Sko RN"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3153
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 463,
+       "maxOdds": 463
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1226,
+       "trend": -0.027560686830497796
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 791371,
+      "name": "Maxim af Djupmyra"
+     },
+     "driver": {
+      "firstName": "Marcus",
+      "lastName": "Lilius",
+      "shortName": "Lil Ma"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1206
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 923,
+       "maxOdds": 923
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 136,
+       "trend": -0.00866780718336484
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 790770,
+      "name": "Staro Timo"
+     },
+     "driver": {
+      "firstName": "Stefan",
+      "lastName": "Arvidsson",
+      "shortName": "Arv St"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1846,
+       "maxOdds": 1846
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 154,
+       "trend": -0.0033789603024574656
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 799976,
+      "name": "Plenty Coups"
+     },
+     "driver": {
+      "firstName": "Ludwig",
+      "lastName": "Wickman",
+      "shortName": "Wic Lu"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 5540,
+       "maxOdds": 5540
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 56,
+       "trend": -0.0006771896660365479
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 12,
+     "horse": {
+      "id": 799679,
+      "name": "I'm a Bad Boy"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 443
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 114,
+       "maxOdds": 114
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 125,
+       "trend": -0.001748582230623819
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12_33_10",
+   "name": "Autotjänst-Laitis - Sanitys lopp - Spårtrappa - STL Bronsdivisionen mot STL Silverdivisionen (Final Solvalla 26/12)",
+   "date": "2026-12-12",
+   "number": 10,
+   "startTime": "2026-12-12T16:54:00",
+   "scheduledStartTime": "2026-12-12T16:54:00",
+   "track": {
+    "id": 33,
+    "name": "Östersund"
+   },
+   "status": "upcoming",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-12-12_33_10",
+     "status": "bettable",
+     "timestamp": "2026-12-10 08:16:45",
+     "turnover": 186900,
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 808545,
+      "name": "Evergreen Bar"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Kihle",
+      "shortName": "Kih He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1535
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 274,
+       "maxOdds": 274
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 94,
+       "trend": -0.0025081370618353672
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 784071,
+      "name": "Lots of Fun Sisu"
+     },
+     "driver": {
+      "firstName": "Petter",
+      "lastName": "Lundberg",
+      "shortName": "Lun Pe"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 745
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 142,
+       "maxOdds": 142
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3473,
+       "trend": -0.004654797164237834
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 780334,
+      "name": "Staro Roseway"
+     },
+     "driver": {
+      "firstName": "Susanne H",
+      "lastName": "Osterling",
+      "shortName": "Ost SH"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 6584
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 912,
+       "maxOdds": 912
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 63,
+       "trend": -0.00094294604174872
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 790098,
+      "name": "Evita Jacase"
+     },
+     "driver": {
+      "firstName": "Noralf",
+      "lastName": "Braekken",
+      "shortName": "Bra No"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 687,
+       "maxOdds": 687
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 100,
+       "trend": 0.0012255061047656557
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 782134,
+      "name": "Mago Launcher"
+     },
+     "driver": {
+      "firstName": "Tomas",
+      "lastName": "Pettersson",
+      "shortName": "Pet To"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1150
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 353,
+       "maxOdds": 353
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 331,
+       "trend": 0.0049764749901535996
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 773326,
+      "name": "Sighni Burge"
+     },
+     "driver": {
+      "firstName": "Zeb",
+      "lastName": "Jonasson",
+      "shortName": "Jon Ze"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3853
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1376,
+       "maxOdds": 1376
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 123,
+       "trend": -0.007012331626624656
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 772590,
+      "name": "Pure Atlas"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1233
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 322,
+       "maxOdds": 322
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 583,
+       "trend": -0.019071343048444267
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 749542,
+      "name": "Västerbo Tramp"
+     },
+     "driver": {
+      "firstName": "Rikard N",
+      "lastName": "Skoglund",
+      "shortName": "Sko RN"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 939
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 470,
+       "maxOdds": 470
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 505,
+       "trend": -0.013880791650255998
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 780044,
+      "name": "Bank Angel"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Svensson",
+      "shortName": "Sve He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 7609
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1779,
+       "maxOdds": 1779
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 74,
+       "trend": -0.004101610870421426
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 792381,
+      "name": "GooGoo Fairytale"
+     },
+     "driver": {
+      "firstName": "Mats E",
+      "lastName": "Djuse",
+      "shortName": "Dju ME"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 192
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 155,
+       "maxOdds": 155
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3489,
+       "trend": 0.06381215833005116
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 775533,
+      "name": "Bettle Hanover"
+     },
+     "driver": {
+      "firstName": "Marcus",
+      "lastName": "Lilius",
+      "shortName": "Lil Ma"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3397
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 498,
+       "maxOdds": 498
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 252,
+       "trend": -0.015531146120519888
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 12,
+     "horse": {
+      "id": 772674,
+      "name": "S.G.Mistral"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 997
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 228,
+       "maxOdds": 228
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 915,
+       "trend": -0.002311035840882228
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12_33_11",
+   "name": "Engelins - Franceska Stars Minne",
+   "date": "2026-12-12",
+   "number": 11,
+   "startTime": "2026-12-12T17:16:00",
+   "scheduledStartTime": "2026-12-12T17:16:00",
+   "track": {
+    "id": 33,
+    "name": "Östersund"
+   },
+   "status": "upcoming",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-12-12_33_11",
+     "status": "bettable",
+     "timestamp": "2026-12-10 08:16:45",
+     "turnover": 335900,
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 787863,
+      "name": "One Big Bang"
+     },
+     "driver": {
+      "firstName": "Paw",
+      "lastName": "Mahony",
+      "shortName": "Mah Pa"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2006
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 281,
+       "maxOdds": 281
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 150,
+       "trend": -0.006433328081922016
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 780775,
+      "name": "Grand Eagle"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Svensson",
+      "shortName": "Sve He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1078
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 523,
+       "maxOdds": 523
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 142,
+       "trend": -0.00585964159117763
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 779030,
+      "name": "Moss Wood"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2368
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1094,
+       "maxOdds": 1094
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 60,
+       "trend": 0.002230972823946435
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 784996,
+      "name": "Lion Sisu"
+     },
+     "driver": {
+      "firstName": "Henrik",
+      "lastName": "Kihle",
+      "shortName": "Kih He"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1280
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 236,
+       "maxOdds": 236
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 825,
+       "trend": -0.0005185978731784141
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 791686,
+      "name": "B.G.Hafsa"
+     },
+     "driver": {
+      "firstName": "Hans",
+      "lastName": "Bergh",
+      "shortName": "Ber Ha"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 484
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 423,
+       "maxOdds": 423
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 62,
+       "trend": -0.004063792831823553
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 1,
+     "horse": {
+      "id": 773719,
+      "name": "In Your Time"
+     },
+     "driver": {
+      "firstName": "Kevin",
+      "lastName": "Svedlund",
+      "shortName": "Sve Ke"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1245,
+       "maxOdds": 1245
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 199,
+       "trend": -0.007474155179204411
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 2,
+     "horse": {
+      "id": 784578,
+      "name": "The Little Plug"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 674
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 246,
+       "maxOdds": 246
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2938,
+       "trend": -0.02777914533280823
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 3,
+     "horse": {
+      "id": 761626,
+      "name": "Kocu Boko"
+     },
+     "driver": {
+      "firstName": "Tomas",
+      "lastName": "Pettersson",
+      "shortName": "Pet To"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 8025
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 634,
+       "maxOdds": 634
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 57,
+       "trend": -0.004468432453721937
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 4,
+     "horse": {
+      "id": 793211,
+      "name": "Readly Winner"
+     },
+     "driver": {
+      "firstName": "Rikard N",
+      "lastName": "Skoglund",
+      "shortName": "Sko RN"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1549
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 261,
+       "maxOdds": 261
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1379,
+       "trend": 0.011715836943678615
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 5,
+     "horse": {
+      "id": 780377,
+      "name": "Global Education"
+     },
+     "driver": {
+      "firstName": "Fredrik",
+      "lastName": "Plassen",
+      "shortName": "Pla Fr"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2061
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 740,
+       "maxOdds": 740
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 205,
+       "trend": 0.004529846396218982
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 6,
+     "horse": {
+      "id": 772656,
+      "name": "Perfect Harmony"
+     },
+     "driver": {
+      "firstName": "Jan-Olof",
+      "lastName": "Johansson",
+      "shortName": "Joh JO"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4051
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1214,
+       "maxOdds": 1214
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 32,
+       "trend": 0.002283981882630957
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 7,
+     "horse": {
+      "id": 785006,
+      "name": "Rock Solid"
+     },
+     "driver": {
+      "firstName": "Mats E",
+      "lastName": "Djuse",
+      "shortName": "Dju ME"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1620
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 198,
+       "maxOdds": 198
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1078,
+       "trend": 0.056604816857030324
+      }
+     }
+    },
+    {
+     "number": 13,
+     "postPosition": 8,
+     "horse": {
+      "id": 777729,
+      "name": "Hercules Godiva"
+     },
+     "driver": {
+      "firstName": "Marcus",
+      "lastName": "Lilius",
+      "shortName": "Lil Ma"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9999
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1131,
+       "maxOdds": 1131
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 354,
+       "trend": -0.007110535643954311
+      }
+     }
+    },
+    {
+     "number": 14,
+     "postPosition": 1,
+     "horse": {
+      "id": 778241,
+      "name": "Viking Lane"
+     },
+     "driver": {
+      "firstName": "Micael",
+      "lastName": "Melander",
+      "shortName": "Mel Mi"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1282
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1161,
+       "maxOdds": 1161
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 83,
+       "trend": -0.0034361874753840085
+      }
+     }
+    },
+    {
+     "number": 15,
+     "postPosition": 1,
+     "horse": {
+      "id": 788192,
+      "name": "Epsom As"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 376
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 318,
+       "maxOdds": 318
+      },
+      "V75": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2437,
+       "trend": -0.010211638440330822
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "version": 1796887177444,
+ "newBettingSystem": true,
+ "type": "V75"
+}
