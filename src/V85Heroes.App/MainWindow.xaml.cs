@@ -11,9 +11,9 @@ public partial class MainWindow : Window
     private readonly Dictionary<string, Func<FrameworkElement>> _pages = new()
     {
         ["overview"] = () => new OverviewView(),
-        ["game"] = () => new PlaceholderView("Omgång", "Här visas avdelningar, hästar och resultat. Kommer i nästa version."),
-        ["coupon"] = () => new PlaceholderView("Lägg in rad", "Här lägger deltagarna in sina rader. Kommer i nästa version."),
-        ["participants"] = () => new PlaceholderView("Deltagare", "Här lägger du till travkompisarna. Kommer i nästa version."),
+        ["game"] = () => new GameView(),
+        ["coupon"] = () => new CouponView(),
+        ["participants"] = () => new ParticipantsView(),
         ["stats"] = () => new PlaceholderView("Statistik", "Månads- och årsstatistik med grafer. Kommer i en senare version."),
         ["settings"] = () => new SettingsView(),
     };
