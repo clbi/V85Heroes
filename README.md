@@ -16,13 +16,53 @@ En portabel Windows-app för ett gäng travkompisar som spelar ATG:s stora lörd
 
 ## Installera
 
-1. Gå till [Releases](../../releases) och ladda ner senaste `V85Heroes.zip`.
-2. Packa upp mappen var du vill, t.ex. på skrivbordet eller ett USB-minne.
-3. Starta `V85Heroes.exe`. Ingen installation behövs.
+Programmet är inte signerat, så Windows varnar första gången. Följ stegen nedan så går det bra.
+
+### 1. Ladda ner
+
+Gå till [Releases](../../releases) och ladda ner senaste **V85Heroes.zip**.
+
+### 2. Avblockera zip-filen
+
+Högerklicka på zip-filen, välj **Egenskaper**, kryssa i **Avblockera** längst ner och tryck **OK**.
+Gör det *innan* du packar upp, så följer inte blockeringen med till programmet.
+
+![Egenskaper för V85Heroes.zip med Avblockera ikryssad](docs/install/01-avblockera.png)
+
+### 3. Packa upp till en egen mapp
+
+Högerklicka på zip-filen och välj **Extrahera alla**. Skriv `C:\` som mål och tryck **Extrahera**.
+Zip-filen innehåller redan mappen `V85Heroes`, så programmet hamnar i `C:\V85Heroes`.
+Det går lika bra med en annan mapp eller ett USB-minne.
+
+![Extrahera komprimerade mappar med C:\ som mål](docs/install/02-extrahera.png)
+
+### 4. Starta programmet
+
+Dubbelklicka på **V85Heroes.exe**. Ingen installation behövs.
 
 All data sparas som JSON-filer i mappen `data` bredvid programmet. Ta backup genom att kopiera den mappen.
 
-Windows kan varna för att programmet inte är signerat. Välj *Mer info* → *Kör ändå*.
+![Mappen C:\V85Heroes med V85Heroes.exe](docs/install/03-mappen.png)
+
+### 5. Om Windows säger "Windows skyddade datorn"
+
+Klicka på **Mer info** och sedan **Kör ändå**. Det behövs bara första gången.
+
+![SmartScreen: först Mer info, sedan Kör ändå](docs/install/04-smartscreen.png)
+
+### Om det ändå inte startar
+
+Då är troligen **Smart App Control** påslaget, och den släpper aldrig igenom osignerade program,
+inte ens med *Kör ändå*. Den går att stänga av i **Windows-säkerhet** → **Appkontroll och webbläsarkontroll**
+→ **Inställningar för Smart App Control** → **Av**.
+
+> **Tänk efter först:** det sänker skyddet på datorn, och Smart App Control kan inte slås på igen
+> utan att installera om Windows. Gör det bara om du är bekväm med det.
+
+![Smart App Control i Windows-säkerhet, inställd på Av](docs/install/05-smart-app-control.png)
+
+*Bilderna är återskapade för att visa var du ska klicka. Exakt utseende kan skilja lite mellan Windows-versioner.*
 
 ## Regler som appen räknar med
 
