@@ -23,7 +23,7 @@ jobs:
         run: dotnet test tests/V85Heroes.Core.Tests -c Release
 
       - name: Publicera portabel exe
-        run: dotnet publish src/V85Heroes.App/V85Heroes.App.csproj -c Release -o publish /p:Version=0.1.${{ github.run_number }}
+        run: dotnet publish src/V85Heroes.App/V85Heroes.App.csproj -c Release -o publish /p:Version=1.0.${{ github.run_number }}
 
       - name: Röktest (öppnar alla sidor)
         shell: pwsh
@@ -52,5 +52,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $tag = "v0.1.${{ github.run_number }}"
+          $tag = "v1.0.${{ github.run_number }}"
           gh release create $tag V85Heroes.zip --title "V85 Heroes $tag" --notes "Ladda ner V85Heroes.zip, packa upp och starta V85Heroes.exe. Data sparas i mappen data bredvid programmet."
