@@ -1,5 +1,7 @@
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Media;
+using V85Heroes.Core.Calculation;
 using V85Heroes.Core.Models;
 
 namespace V85Heroes.App.Views;
@@ -24,8 +26,13 @@ public partial class OverviewView : UserControl
         {
             GameTitle.Text = Formatting.GameTitle(game);
             GameStatus.Text = Formatting.GameStatus(game, DateTimeOffset.Now);
-            LegsList.ItemsSource = game.Legs.Select(l => new
+            var board = Leaderboard.Build(game, AppServices.Store.LoadCoupons(game.Id), AppServices.Store.LoadParticipants());
+            RenderBoard(game, board);
+            LegsList.ItemsSource = game.Legs.Select((l, i) => new
             {
+                Hitters = l.IsDecided && board.Count > 0
+                    ? $"{board.Count(b => b.LegHits[i] == true)} av {board.Count} hade vinnaren"
+                    : "",
                 Leg = $"Avd {l.Number}",
                 Race = $"Lopp {l.RaceNumber}",
                 Time = Formatting.Time(l.StartTime),
@@ -39,6 +46,36 @@ public partial class OverviewView : UserControl
             .ToList();
         NoUpcomingText.Visibility = summaries.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
         UpcomingList.ItemsSource = summaries;
+    }
+
+    private void RenderBoard(Game game, List<LeaderboardEntry> board)
+    {
+        NoCouponsText.Visibility = board.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
+        var good = (Brush)FindResource("GoodBrush");
+        var bad = (Brush)FindResource("BadBrush");
+        var muted = (Brush)FindResource("MutedBrush");
+        var text = (Brush)FindResource("TextBrush");
+        var accent = (Brush)FindResource("AccentBrush");
+        var pending = new SolidColorBrush(Color.FromRgb(0x47, 0x55, 0x69));
+
+        BoardList.ItemsSource = board.Select((b, i) => new
+        {
+            Rank = (i + 1).ToString(),
+            Name = b.Participant.Name,
+            Brush = ParticipantsView.BrushFrom(b.Participant.Color),
+            Stake = $"{b.Rows:N0} rader · {Formatting.Kr(b.Cost)}",
+            CorrectText = b.DecidedLegs == 0 ? "–" : $"{b.Correct} rätt",
+            CorrectBrush = b.DecidedLegs > 0 && b.StillPerfect ? good : text,
+            Legs = b.LegHits.Select((hit, leg) => new
+            {
+                Text = (leg + 1).ToString(),
+                Brush = hit switch { true => good, false => bad, null => pending },
+                Tip = hit switch { true => "Rätt", false => "Fel", null => "Ej avgjord" },
+            }).ToList(),
+            WinText = b.IsFinal ? Formatting.Kr(b.Winnings) : b.DecidedLegs == b.LegCount ? "väntar på utdelning" : b.StillPerfect && b.DecidedLegs > 0 ? "alla rätt hittills!" : "",
+            WinBrush = b.IsFinal && b.Winnings > 0 ? accent : b.StillPerfect ? good : muted,
+            NetText = b.IsFinal ? "Netto " + (b.Net >= 0 ? "+" : "") + Formatting.Kr(b.Net) : "",
+        }).ToList();
     }
 
     private static string WinnerName(Leg leg, int number)

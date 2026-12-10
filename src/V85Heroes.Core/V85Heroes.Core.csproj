@@ -8,6 +8,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="Export\report.html" />
+  </ItemGroup>
+
+  <ItemGroup>
     <InternalsVisibleTo Include="V85Heroes.Core.Tests" />
   </ItemGroup>
 
