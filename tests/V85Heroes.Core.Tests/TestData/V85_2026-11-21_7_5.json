@@ -1,0 +1,4636 @@
+{
+ "@type": ".Game",
+ "id": "V85_2026-11-21_7_5",
+ "status": "results",
+ "pools": {
+  "V85": {
+   "@type": ".MarkingBetPool",
+   "id": "V85_2026-11-21_7_5",
+   "status": "results",
+   "timestamp": "2026-11-21 18:03:30",
+   "turnover": 7684905400,
+   "addOns": [
+    "boost"
+   ],
+   "result": {
+    "@type": ".MarkingBetResult",
+    "payouts": {
+     "5": {
+      "systems": 2421858,
+      "payout": 700
+     },
+     "6": {
+      "systems": 234119,
+      "payout": 3200
+     },
+     "7": {
+      "systems": 9389,
+      "payout": 106300
+     },
+     "8": {
+      "systems": 104,
+      "payout": 14296200
+     }
+    },
+    "boostInfo": {
+     "boostCode": "876",
+     "boostPayouts": [
+      {
+       "correct": 8,
+       "amount": 142962000,
+       "multiplier": 10
+      },
+      {
+       "correct": 7,
+       "amount": 10630000,
+       "multiplier": 100
+      },
+      {
+       "correct": 6,
+       "amount": 320000,
+       "multiplier": 100
+      },
+      {
+       "correct": 5,
+       "amount": 70000,
+       "multiplier": 100
+      }
+     ],
+     "resultComplete": true
+    }
+   },
+   "betType": "V85",
+   "harry": false,
+   "systemCount": 1183599,
+   "payouts": {
+    "5": 1748315900,
+    "6": 749278200,
+    "7": 999037700,
+    "8": 1498556500
+   },
+   "potentialPayoutRaceId": "2026-11-21_7_12"
+  }
+ },
+ "races": [
+  {
+   "id": "2026-11-21_7_5",
+   "name": "STL Diamantstoet (Försök 4 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-11-21",
+   "number": 5,
+   "startTime": "2026-11-21T15:00:22",
+   "scheduledStartTime": "2026-11-21T15:00:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "1.5 längd",
+    "scratchings": [
+     1,
+     3,
+     11,
+     12
+    ]
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_5",
+     "status": "results",
+     "timestamp": "2026-11-21 15:20:00",
+     "turnover": 62754900,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 7,
+        "odds": 240
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "scratched": true,
+     "postPosition": 1,
+     "horse": {
+      "id": 799443,
+      "name": "Annabelle"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "result": {
+      "finishOrder": 51,
+      "finalOdds": 0.0,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 1,
+     "horse": {
+      "id": 790153,
+      "name": "Global Gaiety"
+     },
+     "driver": {
+      "firstName": "Johan",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Jo"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 3
+      },
+      "prizeMoney": 15000,
+      "finalOdds": 5.32,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 532
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 181,
+       "maxOdds": 181
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2050
+      }
+     }
+    },
+    {
+     "number": 3,
+     "scratched": true,
+     "postPosition": 3,
+     "horse": {
+      "id": 781173,
+      "name": "Global Election"
+     },
+     "driver": {
+      "firstName": "Markus",
+      "lastName": "Waldmüller",
+      "shortName": "Wal Ma"
+     },
+     "result": {
+      "finishOrder": 53,
+      "finalOdds": 0.0,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 39
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 2,
+     "horse": {
+      "id": 792293,
+      "name": "Drag Racing"
+     },
+     "driver": {
+      "firstName": "Jenny",
+      "lastName": "Brunzell",
+      "shortName": "Bru Je"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 0
+      },
+      "prizeMoney": 75000,
+      "finalOdds": 6.12,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 612
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 201,
+       "maxOdds": 201,
+       "odds": 201
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1677
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 3,
+     "horse": {
+      "id": 778011,
+      "name": "Queen of Power"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "result": {
+      "place": 7,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 5
+      },
+      "galloped": true,
+      "prizeMoney": 7500,
+      "finalOdds": 16.5,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1650
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 302,
+       "maxOdds": 302
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 400
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 4,
+     "horse": {
+      "id": 792689,
+      "name": "Sassy But Classy"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 1
+      },
+      "prizeMoney": 40000,
+      "finalOdds": 9.64,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 964
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 246,
+       "maxOdds": 246,
+       "odds": 246
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 714
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 5,
+     "horse": {
+      "id": 774845,
+      "name": "Riverdale Z."
+     },
+     "driver": {
+      "firstName": "Conrad",
+      "lastName": "Lugauer",
+      "shortName": "Lug Co"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 8
+      },
+      "prizeMoney": 150000,
+      "finalOdds": 2.4,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 240,
+       "finalOdds": 240
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 139,
+       "maxOdds": 139,
+       "odds": 139
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3014
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 6,
+     "horse": {
+      "id": 773615,
+      "name": "Be My Baby"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg",
+      "shortName": "Uhr Th"
+     },
+     "result": {
+      "place": 8,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 6
+      },
+      "prizeMoney": 5000,
+      "finalOdds": 66.86,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 6686
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 823,
+       "maxOdds": 823
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 87
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 786693,
+      "name": "Lainy K.W."
+     },
+     "driver": {
+      "firstName": "Stefan",
+      "lastName": "Persson",
+      "shortName": "Per St"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 3
+      },
+      "prizeMoney": 25000,
+      "finalOdds": 6.16,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 616
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 181,
+       "maxOdds": 181
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1567
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 788933,
+      "name": "Juventas"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 4
+      },
+      "prizeMoney": 11500,
+      "finalOdds": 14.36,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1436
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 279,
+       "maxOdds": 279
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 446
+      }
+     }
+    },
+    {
+     "number": 11,
+     "scratched": true,
+     "postPosition": 11,
+     "horse": {
+      "id": 785106,
+      "name": "Just for Show"
+     },
+     "driver": {
+      "firstName": "Gustav",
+      "lastName": "Johansson",
+      "shortName": "Joh Gu"
+     },
+     "result": {
+      "finishOrder": 61,
+      "finalOdds": 0.0,
+      "startNumber": 11
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": true,
+     "postPosition": 12,
+     "horse": {
+      "id": 812562,
+      "name": "Sahara Firebird"
+     },
+     "driver": {
+      "firstName": "Michael",
+      "lastName": "Nimczyk",
+      "shortName": "Nim Mi"
+     },
+     "result": {
+      "finishOrder": 62,
+      "finalOdds": 0.0,
+      "startNumber": 12
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21_7_6",
+   "name": "Meadow Prophets Minne 2026 - STL Gulddivisionen (Försök 11 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-11-21",
+   "number": 6,
+   "startTime": "2026-11-21T15:22:23",
+   "scheduledStartTime": "2026-11-21T15:22:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "3.5 längd"
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_6",
+     "status": "results",
+     "timestamp": "2026-11-21 15:42:30",
+     "turnover": 86696300,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 5,
+        "odds": 354
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 768713,
+      "name": "Great Time Trot"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 6
+      },
+      "prizeMoney": 25000,
+      "finalOdds": 38.74,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3874
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 272,
+       "maxOdds": 272
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 54,
+       "potentialPayout": {
+        "value": 210200
+       }
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 771801,
+      "name": "A Fair Day"
+     },
+     "driver": {
+      "firstName": "Oscar",
+      "lastName": "Ginman",
+      "shortName": "Gin Os"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 4
+      },
+      "prizeMoney": 75000,
+      "finalOdds": 1.35,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 135
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 100,
+       "maxOdds": 100,
+       "odds": 100
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 7842,
+       "potentialPayout": {
+        "value": 2900
+       }
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 751799,
+      "name": "Sweetman"
+     },
+     "driver": {
+      "firstName": "Adrian",
+      "lastName": "Kolgjini",
+      "shortName": "Kol Ad"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 10,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 5
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 72.32,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 7232
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 962,
+       "maxOdds": 962
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 25,
+       "potentialPayout": {
+        "value": 355600
+       }
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 758563,
+      "name": "Ture L.A."
+     },
+     "driver": {
+      "firstName": "Tobias J",
+      "lastName": "Gustafsson",
+      "shortName": "Gus TJ"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 4
+      },
+      "prizeMoney": 40000,
+      "finalOdds": 38.24,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3824
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 394,
+       "maxOdds": 394,
+       "odds": 394
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 78,
+       "potentialPayout": {
+        "value": 130200
+       }
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 779776,
+      "name": "Boscha Diablo"
+     },
+     "driver": {
+      "firstName": "Johan",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Jo"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 1
+      },
+      "prizeMoney": 150000,
+      "finalOdds": 3.54,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 354,
+       "finalOdds": 354
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 119,
+       "maxOdds": 119,
+       "odds": 119
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1686,
+       "potentialPayout": {
+        "value": 10100
+       }
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 788791,
+      "name": "Eclipse As"
+     },
+     "driver": {
+      "firstName": "Claes",
+      "lastName": "Sjöström",
+      "shortName": "Sjö Cl"
+     },
+     "result": {
+      "place": 8,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 0
+      },
+      "prizeMoney": 5000,
+      "finalOdds": 75.31,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 7531
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 651,
+       "maxOdds": 651
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 28,
+       "potentialPayout": {
+        "value": 378300
+       }
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 777006,
+      "name": "Västerbo Exciting"
+     },
+     "driver": {
+      "firstName": "Åke",
+      "lastName": "Lindblom",
+      "shortName": "Lin Åk"
+     },
+     "result": {
+      "place": 7,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 9
+      },
+      "prizeMoney": 7500,
+      "finalOdds": 43.79,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4379
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 345,
+       "maxOdds": 345
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 93,
+       "potentialPayout": {
+        "value": 124200
+       }
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 767446,
+      "name": "Karat River"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Pe"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 8
+      },
+      "prizeMoney": 11500,
+      "finalOdds": 30.71,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3071
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 337,
+       "maxOdds": 337
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 155,
+       "potentialPayout": {
+        "value": 72300
+       }
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 757904,
+      "name": "Natorp Bo"
+     },
+     "driver": {
+      "firstName": "Tyler",
+      "lastName": "Mifsud",
+      "shortName": "Mif Ty"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 9,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 2
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 92.18,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9218
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 742,
+       "maxOdds": 742
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 20,
+       "potentialPayout": {
+        "value": 547100
+       }
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 752495,
+      "name": "Four Guys Dream"
+     },
+     "driver": {
+      "firstName": "Stefan",
+      "lastName": "Persson",
+      "shortName": "Per St"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 7
+      },
+      "prizeMoney": 15000,
+      "finalOdds": 105.29,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 10529
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 898,
+       "maxOdds": 898
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 19,
+       "potentialPayout": {
+        "value": 581800
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21_7_7",
+   "name": "STL Stodivisionen (Försök 6 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-11-21",
+   "number": 7,
+   "startTime": "2026-11-21T15:44:49",
+   "scheduledStartTime": "2026-11-21T15:44:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "5 längder"
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_7",
+     "status": "results",
+     "timestamp": "2026-11-21 16:05:45",
+     "turnover": 95620000,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 12,
+        "odds": 3398
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 785185,
+      "name": "Millevie R.D."
+     },
+     "driver": {
+      "firstName": "Markus",
+      "lastName": "Waldmüller",
+      "shortName": "Wal Ma"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 11,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 1
+      },
+      "galloped": true,
+      "prizeMoney": 2500,
+      "finalOdds": 51.85,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 5185
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 879,
+       "maxOdds": 879
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 165,
+       "potentialPayout": {
+        "value": 230600
+       }
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 799636,
+      "name": "Princess Garde"
+     },
+     "driver": {
+      "firstName": "Per",
+      "lastName": "Nordström",
+      "shortName": "Nor Pe"
+     },
+     "result": {
+      "finishOrder": 45,
+      "kmTime": {
+       "code": "13"
+      },
+      "galloped": true,
+      "disqualified": true,
+      "prizeMoney": 2500,
+      "finalOdds": 57.14,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 5714
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1029,
+       "maxOdds": 1029
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 114,
+       "potentialPayout": {
+        "value": 295000
+       }
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 792322,
+      "name": "Scandalous Zon"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 6
+      },
+      "prizeMoney": 62500,
+      "finalOdds": 4.47,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 447
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 204,
+       "maxOdds": 204,
+       "odds": 204
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1967,
+       "potentialPayout": {
+        "value": 24500
+       }
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 790151,
+      "name": "Miss Borga"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 12,
+      "kmTime": {
+       "code": "u"
+      },
+      "galloped": true,
+      "prizeMoney": 2500,
+      "finalOdds": 24.39,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2439
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 581,
+       "maxOdds": 581
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 318,
+       "potentialPayout": {
+        "value": 116300
+       }
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 794296,
+      "name": "Älvdans"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg",
+      "shortName": "Uhr Th"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 8
+      },
+      "prizeMoney": 34000,
+      "finalOdds": 19.78,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1978
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 531,
+       "maxOdds": 531,
+       "odds": 531
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 259,
+       "potentialPayout": {
+        "value": 126300
+       }
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 791951,
+      "name": "Glittra Vendil"
+     },
+     "driver": {
+      "firstName": "Joakim",
+      "lastName": "Lövgren",
+      "shortName": "Löv Jo"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 10,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 6
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 7.3,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 730
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 276,
+       "maxOdds": 276
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 499,
+       "potentialPayout": {
+        "value": 74100
+       }
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 791628,
+      "name": "Isaia Degato"
+     },
+     "driver": {
+      "firstName": "Tom Erik",
+      "lastName": "Solberg",
+      "shortName": "Sol TE"
+     },
+     "result": {
+      "finishOrder": 44,
+      "kmTime": {
+       "code": "11"
+      },
+      "galloped": true,
+      "disqualified": true,
+      "prizeMoney": 2500,
+      "finalOdds": 4.5,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 450
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 201,
+       "maxOdds": 201
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2363,
+       "potentialPayout": {
+        "value": 20200
+       }
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 790960,
+      "name": "Indian Summer"
+     },
+     "driver": {
+      "firstName": "Jorma",
+      "lastName": "Kontio",
+      "shortName": "Kon Jo"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 8
+      },
+      "prizeMoney": 21000,
+      "finalOdds": 25.27,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2527
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 565,
+       "maxOdds": 565
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 318,
+       "potentialPayout": {
+        "value": 128200
+       }
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 784324,
+      "name": "Olara Boko"
+     },
+     "driver": {
+      "firstName": "Stefan",
+      "lastName": "Persson",
+      "shortName": "Per St"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 9,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 5
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 106.7,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 10670
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 2066,
+       "maxOdds": 2066
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 53,
+       "potentialPayout": {
+        "value": 612800
+       }
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 792515,
+      "name": "Mamadou Pellini"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 13,
+      "kmTime": {
+       "code": "u"
+      },
+      "galloped": true,
+      "prizeMoney": 2500,
+      "finalOdds": 6.85,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 685
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 265,
+       "maxOdds": 265
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1557,
+       "potentialPayout": {
+        "value": 31300
+       }
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 789637,
+      "name": "Maniac Mom Sisu"
+     },
+     "driver": {
+      "firstName": "Victor",
+      "lastName": "Rosleff",
+      "shortName": "Ros Vi"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 9
+      },
+      "prizeMoney": 13500,
+      "finalOdds": 8.8,
+      "startNumber": 11
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 880
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 286,
+       "maxOdds": 286
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1007,
+       "potentialPayout": {
+        "value": 47200
+       }
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 1,
+     "horse": {
+      "id": 793807,
+      "name": "Turfmans Nancy"
+     },
+     "driver": {
+      "firstName": "Gustav",
+      "lastName": "Johansson",
+      "shortName": "Joh Gu"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 5
+      },
+      "prizeMoney": 125000,
+      "finalOdds": 33.98,
+      "startNumber": 12
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3398,
+       "finalOdds": 3398
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 793,
+       "maxOdds": 793,
+       "odds": 793
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 211,
+       "potentialPayout": {
+        "value": 166700
+       }
+      }
+     }
+    },
+    {
+     "number": 13,
+     "postPosition": 2,
+     "horse": {
+      "id": 790762,
+      "name": "Power of Sand"
+     },
+     "driver": {
+      "firstName": "Conrad",
+      "lastName": "Lugauer",
+      "shortName": "Lug Co"
+     },
+     "result": {
+      "place": 7,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 3
+      },
+      "prizeMoney": 7000,
+      "finalOdds": 63.55,
+      "startNumber": 13
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 6355
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1205,
+       "maxOdds": 1205
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 77,
+       "potentialPayout": {
+        "value": 394700
+       }
+      }
+     }
+    },
+    {
+     "number": 14,
+     "postPosition": 3,
+     "horse": {
+      "id": 794803,
+      "name": "Have a Drink on Me"
+     },
+     "driver": {
+      "firstName": "Johan",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Jo"
+     },
+     "result": {
+      "place": 8,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 8
+      },
+      "galloped": true,
+      "prizeMoney": 5000,
+      "finalOdds": 19.85,
+      "startNumber": 14
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1985
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 465,
+       "maxOdds": 465
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 367,
+       "potentialPayout": {
+        "value": 107900
+       }
+      }
+     }
+    },
+    {
+     "number": 15,
+     "postPosition": 4,
+     "horse": {
+      "id": 791366,
+      "name": "Sparkling Power"
+     },
+     "driver": {
+      "firstName": "Claes",
+      "lastName": "Sjöström",
+      "shortName": "Sjö Cl"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 3
+      },
+      "prizeMoney": 10500,
+      "finalOdds": 16.09,
+      "startNumber": 15
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1609
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 416,
+       "maxOdds": 416
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 725,
+       "potentialPayout": {
+        "value": 57100
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21_7_8",
+   "name": "SödervallsExpress - Svensk Uppfödningslöpning 2026 (Gr I. Nat.)",
+   "date": "2026-11-21",
+   "number": 8,
+   "startTime": "2026-11-21T16:08:10",
+   "scheduledStartTime": "2026-11-21T16:06:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "3.5 längd",
+    "scratchings": [
+     8,
+     12
+    ]
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_8",
+     "status": "results",
+     "timestamp": "2026-11-21 16:28:15",
+     "turnover": 103070700,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 3,
+        "odds": 168
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 805611,
+      "name": "Sphinx Boko"
+     },
+     "driver": {
+      "firstName": "Birger",
+      "lastName": "Jörgensen",
+      "shortName": "Jör Bi"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 5
+      },
+      "prizeMoney": 2250,
+      "finalOdds": 12.25,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1225
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 243,
+       "maxOdds": 243
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 392,
+       "potentialPayout": {
+        "value": 2471700
+       }
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 805125,
+      "name": "Martha Minow"
+     },
+     "driver": {
+      "firstName": "Robin",
+      "lastName": "Bakker",
+      "shortName": "Bak Ro"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 10,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 22,
+       "tenths": 9
+      },
+      "galloped": true,
+      "prizeMoney": 2250,
+      "finalOdds": 10.07,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1007
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 221,
+       "maxOdds": 221
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 854,
+       "potentialPayout": {
+        "value": 1116400
+       }
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 805432,
+      "name": "Rocksteady Artist"
+     },
+     "driver": {
+      "firstName": "Claes",
+      "lastName": "Sjöström",
+      "shortName": "Sjö Cl"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 9
+      },
+      "prizeMoney": 1200000,
+      "finalOdds": 1.68,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 168,
+       "finalOdds": 168
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 118,
+       "maxOdds": 118,
+       "odds": 118
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 6551,
+       "potentialPayout": {
+        "value": 206000
+       }
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 806309,
+      "name": "Qule Sting"
+     },
+     "driver": {
+      "firstName": "Daniel",
+      "lastName": "Wäjersten",
+      "shortName": "Wäj Da"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 7
+      },
+      "prizeMoney": 144000,
+      "finalOdds": 7.69,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 769
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 213,
+       "maxOdds": 213
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 677,
+       "potentialPayout": {
+        "value": 1382400
+       }
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 804596,
+      "name": "Dundee"
+     },
+     "driver": {
+      "firstName": "Jorma",
+      "lastName": "Kontio",
+      "shortName": "Kon Jo"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 0
+      },
+      "prizeMoney": 60000,
+      "finalOdds": 45.11,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4511
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 699,
+       "maxOdds": 699
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 44,
+       "potentialPayout": {
+        "value": 20921600
+       }
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 805404,
+      "name": "Auguste"
+     },
+     "driver": {
+      "firstName": "Mika",
+      "lastName": "Forss",
+      "shortName": "For Mi"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 8
+      },
+      "prizeMoney": 96000,
+      "finalOdds": 6.53,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 653
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 199,
+       "maxOdds": 199
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1275,
+       "potentialPayout": {
+        "value": 741000
+       }
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 804039,
+      "name": "Pure Custom Cowboy"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 9,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 7
+      },
+      "prizeMoney": 2250,
+      "finalOdds": 33.58,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3358
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 530,
+       "maxOdds": 530
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 53,
+       "potentialPayout": {
+        "value": 16715000
+       }
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": true,
+     "postPosition": 8,
+     "horse": {
+      "id": 805732,
+      "name": "Zorro Zack"
+     },
+     "driver": {
+      "firstName": "Anders",
+      "lastName": "Zackrisson",
+      "shortName": "Zac An"
+     },
+     "result": {
+      "finishOrder": 58,
+      "finalOdds": 0.0,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3,
+       "potentialPayout": {
+        "jackpot": true
+       }
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 804649,
+      "name": "Tougher Than You"
+     },
+     "driver": {
+      "firstName": "Örjan",
+      "lastName": "Kihlström",
+      "shortName": "Kih Ör"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 4
+      },
+      "prizeMoney": 600000,
+      "finalOdds": 38.27,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3827
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 480,
+       "maxOdds": 480,
+       "odds": 480
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 64,
+       "potentialPayout": {
+        "value": 15481000
+       }
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 806912,
+      "name": "Cora Pearl"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 5
+      },
+      "prizeMoney": 2250,
+      "finalOdds": 31.58,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3158
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 467,
+       "maxOdds": 467
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 72,
+       "potentialPayout": {
+        "value": 11781700
+       }
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 804376,
+      "name": "Shankley"
+     },
+     "driver": {
+      "firstName": "Åke",
+      "lastName": "Lindblom",
+      "shortName": "Lin Åk"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 7
+      },
+      "prizeMoney": 300000,
+      "finalOdds": 82.96,
+      "startNumber": 11
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 8296
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 983,
+       "maxOdds": 983,
+       "odds": 983
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 15,
+       "potentialPayout": {
+        "value": 41165500
+       }
+      }
+     }
+    },
+    {
+     "number": 12,
+     "scratched": true,
+     "postPosition": 12,
+     "horse": {
+      "id": 804877,
+      "name": "Just in Time"
+     },
+     "driver": {
+      "firstName": "Patrik",
+      "lastName": "Fernlund",
+      "shortName": "Fer Pa"
+     },
+     "result": {
+      "finishOrder": 62,
+      "finalOdds": 0.0,
+      "startNumber": 12
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 0,
+       "potentialPayout": {
+        "jackpot": true
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21_7_9",
+   "name": "STL Silverdivisionen (Försök 5 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-11-21",
+   "number": 9,
+   "startTime": "2026-11-21T16:29:17",
+   "scheduledStartTime": "2026-11-21T16:28:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "1 längd"
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_9",
+     "status": "results",
+     "timestamp": "2026-11-21 16:48:45",
+     "turnover": 113086500,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 5,
+        "odds": 646
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 781500,
+      "name": "De Chambeau"
+     },
+     "driver": {
+      "firstName": "Stefan",
+      "lastName": "Persson",
+      "shortName": "Per St"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 2
+      },
+      "prizeMoney": 40000,
+      "finalOdds": 5.72,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 572
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 204,
+       "maxOdds": 204,
+       "odds": 204
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2196,
+       "potentialPayout": {
+        "value": 446400
+       }
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 787115,
+      "name": "Parish Crooks V.S."
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 12,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 0
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 9.06,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 906
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 242,
+       "maxOdds": 242
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1026,
+       "potentialPayout": {
+        "value": 784600
+       }
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 778009,
+      "name": "Maroon Day"
+     },
+     "driver": {
+      "firstName": "Oscar",
+      "lastName": "Ginman",
+      "shortName": "Gin Os"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 10,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 0
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 7.34,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 734
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 289,
+       "maxOdds": 289
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 894,
+       "potentialPayout": {
+        "value": 927500
+       }
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 783491,
+      "name": "Limoncello Boko"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "result": {
+      "place": 8,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 8
+      },
+      "prizeMoney": 5000,
+      "finalOdds": 3.65,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 365
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 177,
+       "maxOdds": 177
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 2051,
+       "potentialPayout": {
+        "value": 441600
+       }
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 807288,
+      "name": "Ideal Stone"
+     },
+     "driver": {
+      "firstName": "Johan",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Jo"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 0
+      },
+      "prizeMoney": 150000,
+      "finalOdds": 6.46,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 646,
+       "finalOdds": 646
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 236,
+       "maxOdds": 236,
+       "odds": 236
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1900,
+       "potentialPayout": {
+        "value": 500900
+       }
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 766650,
+      "name": "Tuppen"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Pe"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 5
+      },
+      "prizeMoney": 11500,
+      "finalOdds": 27.69,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2769
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 596,
+       "maxOdds": 596
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 111,
+       "potentialPayout": {
+        "value": 5624400
+       }
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 764766,
+      "name": "Black Fire"
+     },
+     "driver": {
+      "firstName": "Tyler",
+      "lastName": "Mifsud",
+      "shortName": "Mif Ty"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 9,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 9
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 9.6,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 960
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 306,
+       "maxOdds": 306
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 838,
+       "potentialPayout": {
+        "value": 930900
+       }
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 765856,
+      "name": "Django Silver"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "result": {
+      "place": 7,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 5
+      },
+      "prizeMoney": 7500,
+      "finalOdds": 81.58,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 8158
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1241,
+       "maxOdds": 1241
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 42,
+       "potentialPayout": {
+        "value": 15952300
+       }
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 797848,
+      "name": "Isseymiyake Secret"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg",
+      "shortName": "Uhr Th"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 5
+      },
+      "prizeMoney": 15000,
+      "finalOdds": 37.04,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3704
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 646,
+       "maxOdds": 646
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 177,
+       "potentialPayout": {
+        "value": 4011900
+       }
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 767500,
+      "name": "Always a Pleasure"
+     },
+     "driver": {
+      "firstName": "Magnus",
+      "lastName": "Jakobsson",
+      "shortName": "Jak Ma"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 3
+      },
+      "prizeMoney": 25000,
+      "finalOdds": 28.12,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2812
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 673,
+       "maxOdds": 673
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 45,
+       "potentialPayout": {
+        "value": 11633500
+       }
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 777792,
+      "name": "Let Me In"
+     },
+     "driver": {
+      "firstName": "Claes",
+      "lastName": "Sjöström",
+      "shortName": "Sjö Cl"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 11,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 5
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 110.17,
+      "startNumber": 11
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 11017
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1648,
+       "maxOdds": 1648
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 22,
+       "potentialPayout": {
+        "value": 25433700
+       }
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 12,
+     "horse": {
+      "id": 774366,
+      "name": "Godfather"
+     },
+     "driver": {
+      "firstName": "Iivari",
+      "lastName": "Nurminen",
+      "shortName": "Nur Ii"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 11,
+       "tenths": 2
+      },
+      "prizeMoney": 75000,
+      "finalOdds": 9.62,
+      "startNumber": 12
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 962
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 275,
+       "maxOdds": 275,
+       "odds": 275
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 699,
+       "potentialPayout": {
+        "value": 1032500
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21_7_10",
+   "name": "Spårtrappa - STL Klass III mot STL Klass II (Försök 7 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-11-21",
+   "number": 10,
+   "startTime": "2026-11-21T16:50:30",
+   "scheduledStartTime": "2026-11-21T16:50:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "1 längd",
+    "scratchings": [
+     10
+    ]
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_10",
+     "status": "results",
+     "timestamp": "2026-11-21 17:13:00",
+     "turnover": 116347300,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 8,
+        "odds": 720
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 797574,
+      "name": "Royal Renka"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 9,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 3
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 73.17,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 7317
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1047,
+       "maxOdds": 1047
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 45,
+       "potentialPayout": {
+        "value": 48630900
+       }
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 784347,
+      "name": "Jamie Garline"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 1
+      },
+      "prizeMoney": 13500,
+      "finalOdds": 21.34,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2134
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 449,
+       "maxOdds": 449
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 166,
+       "potentialPayout": {
+        "value": 15927900
+       }
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 791392,
+      "name": "Cruel Eagle"
+     },
+     "driver": {
+      "firstName": "Mathias",
+      "lastName": "Söderlind",
+      "shortName": "Söd Ma"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 12,
+      "kmTime": {
+       "code": "u"
+      },
+      "galloped": true,
+      "prizeMoney": 2500,
+      "finalOdds": 116.37,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 11637
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1856,
+       "maxOdds": 1856
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 27,
+       "potentialPayout": {
+        "value": 58910500
+       }
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 795427,
+      "name": "Swishful"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg",
+      "shortName": "Uhr Th"
+     },
+     "result": {
+      "place": 8,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 3
+      },
+      "prizeMoney": 5000,
+      "finalOdds": 42.12,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4212
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 691,
+       "maxOdds": 691
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 76,
+       "potentialPayout": {
+        "value": 25351900
+       }
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 796589,
+      "name": "Lover Cook"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 8
+      },
+      "galloped": true,
+      "prizeMoney": 62500,
+      "finalOdds": 22.38,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2238
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 455,
+       "maxOdds": 455,
+       "odds": 455
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 306,
+       "potentialPayout": {
+        "value": 8518000
+       }
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 790872,
+      "name": "Corsa's Titan"
+     },
+     "driver": {
+      "firstName": "Jaap",
+      "lastName": "van Rijn",
+      "shortName": "Rij Ja"
+     },
+     "result": {
+      "finishOrder": 44,
+      "kmTime": {
+       "code": "u"
+      },
+      "galloped": true,
+      "disqualified": true,
+      "prizeMoney": 2500,
+      "finalOdds": 2.72,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 272
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 158,
+       "maxOdds": 158
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3514,
+       "potentialPayout": {
+        "value": 709600
+       }
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 794239,
+      "name": "Elroy Face"
+     },
+     "driver": {
+      "firstName": "Adrian",
+      "lastName": "Kolgjini",
+      "shortName": "Kol Ad"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 8
+      },
+      "prizeMoney": 34000,
+      "finalOdds": 9.01,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 901
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 296,
+       "maxOdds": 296,
+       "odds": 296
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1152,
+       "potentialPayout": {
+        "value": 2161300
+       }
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 801015,
+      "name": "Wingait Stefan"
+     },
+     "driver": {
+      "firstName": "Stefan",
+      "lastName": "Persson",
+      "shortName": "Per St"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 7
+      },
+      "prizeMoney": 125000,
+      "finalOdds": 7.2,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 720,
+       "finalOdds": 720
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 249,
+       "maxOdds": 249,
+       "odds": 249
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1757,
+       "potentialPayout": {
+        "value": 1332500
+       }
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 794949,
+      "name": "Frank Caviar"
+     },
+     "driver": {
+      "firstName": "Peter",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Pe"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 10,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 3
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 30.78,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3078
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 555,
+       "maxOdds": 555
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 159,
+       "potentialPayout": {
+        "value": 11302400
+       }
+      }
+     }
+    },
+    {
+     "number": 10,
+     "scratched": true,
+     "postPosition": 10,
+     "horse": {
+      "id": 792638,
+      "name": "Västerbo Outsider"
+     },
+     "driver": {
+      "firstName": "Ken",
+      "lastName": "Ecce",
+      "shortName": "Ecc Ke"
+     },
+     "result": {
+      "finishOrder": 60,
+      "finalOdds": 0.0,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 3,
+       "potentialPayout": {
+        "jackpot": true
+       }
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 10,
+     "horse": {
+      "id": 796895,
+      "name": "Håsjökometen"
+     },
+     "driver": {
+      "firstName": "Victor",
+      "lastName": "Rosleff",
+      "shortName": "Ros Vi"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 0
+      },
+      "prizeMoney": 21000,
+      "finalOdds": 26.18,
+      "startNumber": 11
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2618
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 546,
+       "maxOdds": 546
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 214,
+       "potentialPayout": {
+        "value": 10355100
+       }
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 11,
+     "horse": {
+      "id": 788944,
+      "name": "Fabison"
+     },
+     "driver": {
+      "firstName": "Bernardo",
+      "lastName": "Grasso",
+      "shortName": "Gra Be"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 2
+      },
+      "prizeMoney": 10500,
+      "finalOdds": 89.47,
+      "startNumber": 12
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 8947
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1433,
+       "maxOdds": 1433
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 17,
+       "potentialPayout": {
+        "value": 70701000
+       }
+      }
+     }
+    },
+    {
+     "number": 13,
+     "postPosition": 13,
+     "horse": {
+      "id": 790597,
+      "name": "Global Giant"
+     },
+     "driver": {
+      "firstName": "Johan",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Jo"
+     },
+     "result": {
+      "finishOrder": 43,
+      "kmTime": {
+       "code": "12"
+      },
+      "galloped": true,
+      "disqualified": true,
+      "prizeMoney": 2500,
+      "finalOdds": 5.52,
+      "startNumber": 13
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 552
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 213,
+       "maxOdds": 213
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1627,
+       "potentialPayout": {
+        "value": 1359700
+       }
+      }
+     }
+    },
+    {
+     "number": 14,
+     "postPosition": 14,
+     "horse": {
+      "id": 792391,
+      "name": "Mack One"
+     },
+     "driver": {
+      "firstName": "Birger",
+      "lastName": "Jörgensen",
+      "shortName": "Jör Bi"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 11,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 8
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 96.22,
+      "startNumber": 14
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 9622
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1052,
+       "maxOdds": 1052
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 26,
+       "potentialPayout": {
+        "value": 48900900
+       }
+      }
+     }
+    },
+    {
+     "number": 15,
+     "postPosition": 15,
+     "horse": {
+      "id": 791932,
+      "name": "Levi Wynn"
+     },
+     "driver": {
+      "firstName": "Tyler",
+      "lastName": "Mifsud",
+      "shortName": "Mif Ty"
+     },
+     "result": {
+      "place": 7,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 2
+      },
+      "prizeMoney": 7000,
+      "finalOdds": 6.63,
+      "startNumber": 15
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 663
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 229,
+       "maxOdds": 229
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 909,
+       "potentialPayout": {
+        "value": 2419000
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21_7_11",
+   "name": "STL Klass I (Försök 7 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-11-21",
+   "number": 11,
+   "startTime": "2026-11-21T17:13:12",
+   "scheduledStartTime": "2026-11-21T17:13:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "1.5 längd"
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_11",
+     "status": "results",
+     "timestamp": "2026-11-21 17:38:15",
+     "turnover": 94581500,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 2,
+        "odds": 208
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 810784,
+      "name": "Kung Fu Dot Com"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 3
+      },
+      "prizeMoney": 36000,
+      "finalOdds": 6.03,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 603
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 187,
+       "maxOdds": 187,
+       "odds": 187
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1782,
+       "potentialPayout": {
+        "value": 4079900
+       }
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 818388,
+      "name": "Gurion Font"
+     },
+     "driver": {
+      "firstName": "Jaap",
+      "lastName": "van Rijn",
+      "shortName": "Rij Ja"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 0
+      },
+      "prizeMoney": 135000,
+      "finalOdds": 2.08,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 208,
+       "finalOdds": 208
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 135,
+       "maxOdds": 135,
+       "odds": 135
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 5185,
+       "potentialPayout": {
+        "value": 1502800
+       }
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 769896,
+      "name": "Bear Expectation"
+     },
+     "driver": {
+      "firstName": "Thomas",
+      "lastName": "Uhrberg",
+      "shortName": "Uhr Th"
+     },
+     "result": {
+      "place": 8,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 8
+      },
+      "prizeMoney": 5000,
+      "finalOdds": 19.84,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1984
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 415,
+       "maxOdds": 415
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 305,
+       "potentialPayout": {
+        "value": 43653700
+       }
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 787685,
+      "name": "Wannabe Zaz"
+     },
+     "driver": {
+      "firstName": "Robin",
+      "lastName": "Bakker",
+      "shortName": "Bak Ro"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 1
+      },
+      "prizeMoney": 67500,
+      "finalOdds": 5.63,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 563
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 196,
+       "maxOdds": 196,
+       "odds": 196
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1286,
+       "potentialPayout": {
+        "value": 7828900
+       }
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 813121,
+      "name": "Cay"
+     },
+     "driver": {
+      "firstName": "Joakim",
+      "lastName": "Lövgren",
+      "shortName": "Löv Jo"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 5
+      },
+      "prizeMoney": 22000,
+      "finalOdds": 41.36,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4136
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 665,
+       "maxOdds": 665
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 105,
+       "potentialPayout": {
+        "value": 82135400
+       }
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 791934,
+      "name": "Isaac Wynn"
+     },
+     "driver": {
+      "firstName": "Ole Johan",
+      "lastName": "Östre",
+      "shortName": "Öst OJ"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 6
+      },
+      "galloped": true,
+      "prizeMoney": 11000,
+      "finalOdds": 20.38,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2038
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 427,
+       "maxOdds": 427
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 225,
+       "potentialPayout": {
+        "value": 42600600
+       }
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 809775,
+      "name": "Leicester"
+     },
+     "driver": {
+      "firstName": "Nicolaj",
+      "lastName": "Andersen",
+      "shortName": "And Ni"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 11,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 15,
+       "tenths": 9
+      },
+      "galloped": true,
+      "prizeMoney": 2500,
+      "finalOdds": 60.17,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 6017
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 1043,
+       "maxOdds": 1043
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 24,
+       "potentialPayout": {
+        "value": 237344600
+       }
+      }
+     }
+    },
+    {
+     "number": 8,
+     "postPosition": 8,
+     "horse": {
+      "id": 793408,
+      "name": "Emon Face"
+     },
+     "driver": {
+      "firstName": "Dante",
+      "lastName": "Kolgjini",
+      "shortName": "Kol Da"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 9,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 0
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 21.16,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2116
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 492,
+       "maxOdds": 492
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 117,
+       "potentialPayout": {
+        "value": 57123500
+       }
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 796640,
+      "name": "Datos Rainbow"
+     },
+     "driver": {
+      "firstName": "Stefan",
+      "lastName": "Persson",
+      "shortName": "Per St"
+     },
+     "result": {
+      "place": 7,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 8
+      },
+      "prizeMoney": 7000,
+      "finalOdds": 16.74,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1674
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 365,
+       "maxOdds": 365
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 511,
+       "potentialPayout": {
+        "value": 18780300
+       }
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 791477,
+      "name": "Home Safe"
+     },
+     "driver": {
+      "firstName": "Conrad",
+      "lastName": "Lugauer",
+      "shortName": "Lug Co"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 5
+      },
+      "prizeMoney": 14000,
+      "finalOdds": 18.28,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1828
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 407,
+       "maxOdds": 407
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 297,
+       "potentialPayout": {
+        "value": 26629300
+       }
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 786579,
+      "name": "Secret Brigadoon"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "finishOrder": 42,
+      "kmTime": {
+       "code": "10"
+      },
+      "galloped": true,
+      "disqualified": true,
+      "prizeMoney": 2500,
+      "finalOdds": 45.5,
+      "startNumber": 11
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4550
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 732,
+       "maxOdds": 732
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 46,
+       "potentialPayout": {
+        "value": 318427000
+       }
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 12,
+     "horse": {
+      "id": 792685,
+      "name": "Showtime Zon"
+     },
+     "driver": {
+      "firstName": "Tom Erik",
+      "lastName": "Solberg",
+      "shortName": "Sol TE"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 10,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 14,
+       "tenths": 2
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 32.69,
+      "startNumber": 12
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 3269
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 579,
+       "maxOdds": 579
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 116,
+       "potentialPayout": {
+        "value": 55315000
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "2026-11-21_7_12",
+   "name": "Välkommen på After Race! - STL Bronsdivisionen (Försök 7 i Meeting 7 - Final Solvalla 26/12)",
+   "date": "2026-11-21",
+   "number": 12,
+   "startTime": "2026-11-21T17:35:11",
+   "scheduledStartTime": "2026-11-21T17:35:00",
+   "track": {
+    "id": 7,
+    "name": "Jägersro"
+   },
+   "result": {
+    "victoryMargin": "en halv längd",
+    "scratchings": [
+     8
+    ]
+   },
+   "status": "results",
+   "pools": {
+    "vinnare": {
+     "@type": ".VinnarePool",
+     "id": "vinnare_2026-11-21_7_12",
+     "status": "results",
+     "timestamp": "2026-11-21 18:01:45",
+     "turnover": 157067700,
+     "result": {
+      "@type": ".VinnarePoolRaceResult",
+      "winners": [
+       {
+        "number": 5,
+        "odds": 1415
+       }
+      ]
+     },
+     "betType": "vinnare"
+    }
+   },
+   "starts": [
+    {
+     "number": 1,
+     "postPosition": 1,
+     "horse": {
+      "id": 785691,
+      "name": "Langli"
+     },
+     "driver": {
+      "firstName": "Dante",
+      "lastName": "Kolgjini",
+      "shortName": "Kol Da"
+     },
+     "result": {
+      "place": 3,
+      "finishOrder": 3,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 4
+      },
+      "prizeMoney": 36000,
+      "finalOdds": 16.1,
+      "startNumber": 1
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1610
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 337,
+       "maxOdds": 337,
+       "odds": 337
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 273,
+       "potentialPayout": {
+        "value": 30385100
+       }
+      }
+     }
+    },
+    {
+     "number": 2,
+     "postPosition": 2,
+     "horse": {
+      "id": 793444,
+      "name": "Simon Palema"
+     },
+     "driver": {
+      "firstName": "Hans",
+      "lastName": "Crebas",
+      "shortName": "Cre Ha"
+     },
+     "result": {
+      "place": 7,
+      "finishOrder": 7,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 0
+      },
+      "prizeMoney": 7000,
+      "finalOdds": 6.92,
+      "startNumber": 2
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 692
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 200,
+       "maxOdds": 200
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1783,
+       "potentialPayout": {
+        "value": 3973800
+       }
+      }
+     }
+    },
+    {
+     "number": 3,
+     "postPosition": 3,
+     "horse": {
+      "id": 797041,
+      "name": "Indeed"
+     },
+     "driver": {
+      "firstName": "Ken",
+      "lastName": "Ecce",
+      "shortName": "Ecc Ke"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 10,
+      "kmTime": {
+       "code": "u"
+      },
+      "galloped": true,
+      "prizeMoney": 2500,
+      "finalOdds": 80.2,
+      "startNumber": 3
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 8020
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 922,
+       "maxOdds": 922
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 41,
+       "potentialPayout": {
+        "value": 145490900
+       }
+      }
+     }
+    },
+    {
+     "number": 4,
+     "postPosition": 4,
+     "horse": {
+      "id": 786036,
+      "name": "Global Futurity"
+     },
+     "driver": {
+      "firstName": "Johan",
+      "lastName": "Untersteiner",
+      "shortName": "Unt Jo"
+     },
+     "result": {
+      "place": 2,
+      "finishOrder": 2,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 4
+      },
+      "prizeMoney": 67500,
+      "finalOdds": 6.23,
+      "startNumber": 4
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 623
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 194,
+       "maxOdds": 194,
+       "odds": 194
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 1271,
+       "potentialPayout": {
+        "value": 6987100
+       }
+      }
+     }
+    },
+    {
+     "number": 5,
+     "postPosition": 5,
+     "horse": {
+      "id": 786299,
+      "name": "Ugalli"
+     },
+     "driver": {
+      "firstName": "Björn",
+      "lastName": "Goop",
+      "shortName": "Goo Bj"
+     },
+     "result": {
+      "place": 1,
+      "finishOrder": 1,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 3
+      },
+      "prizeMoney": 135000,
+      "finalOdds": 14.15,
+      "startNumber": 5
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1415,
+       "finalOdds": 1415
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 298,
+       "maxOdds": 298,
+       "odds": 298
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 442,
+       "potentialPayout": {
+        "value": 14296200
+       }
+      }
+     }
+    },
+    {
+     "number": 6,
+     "postPosition": 6,
+     "horse": {
+      "id": 771265,
+      "name": "Modric Renka"
+     },
+     "driver": {
+      "firstName": "Jaap",
+      "lastName": "van Rijn",
+      "shortName": "Rij Ja"
+     },
+     "result": {
+      "place": 6,
+      "finishOrder": 6,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 9
+      },
+      "prizeMoney": 11000,
+      "finalOdds": 1.92,
+      "startNumber": 6
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 192
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 133,
+       "maxOdds": 133
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 5214,
+       "potentialPayout": {
+        "value": 1733800
+       }
+      }
+     }
+    },
+    {
+     "number": 7,
+     "postPosition": 7,
+     "horse": {
+      "id": 778382,
+      "name": "Zigzag Zagazoo"
+     },
+     "driver": {
+      "firstName": "Magnus",
+      "lastName": "Jakobsson",
+      "shortName": "Jak Ma"
+     },
+     "result": {
+      "place": 5,
+      "finishOrder": 5,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 9
+      },
+      "prizeMoney": 14000,
+      "finalOdds": 47.8,
+      "startNumber": 7
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 4780
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 840,
+       "maxOdds": 840
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 45,
+       "potentialPayout": {
+        "value": 130206400
+       }
+      }
+     }
+    },
+    {
+     "number": 8,
+     "scratched": true,
+     "postPosition": 8,
+     "horse": {
+      "id": 786288,
+      "name": "Ulaya"
+     },
+     "driver": {
+      "firstName": "Mika",
+      "lastName": "Forss",
+      "shortName": "For Mi"
+     },
+     "result": {
+      "finishOrder": 58,
+      "finalOdds": 0.0,
+      "startNumber": 8
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 0
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 0,
+       "maxOdds": 0
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 38,
+       "potentialPayout": {
+        "jackpot": true
+       }
+      }
+     }
+    },
+    {
+     "number": 9,
+     "postPosition": 9,
+     "horse": {
+      "id": 808848,
+      "name": "Fly Express"
+     },
+     "driver": {
+      "firstName": "Carl Johan",
+      "lastName": "Jepson",
+      "shortName": "Jep CJ"
+     },
+     "result": {
+      "finishOrder": 41,
+      "kmTime": {
+       "code": "u"
+      },
+      "galloped": true,
+      "disqualified": true,
+      "prizeMoney": 2500,
+      "finalOdds": 12.31,
+      "startNumber": 9
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 1231
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 283,
+       "maxOdds": 283
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 409,
+       "potentialPayout": {
+        "value": 15312500
+       }
+      }
+     }
+    },
+    {
+     "number": 10,
+     "postPosition": 10,
+     "horse": {
+      "id": 787464,
+      "name": "Don Quijote Face"
+     },
+     "driver": {
+      "firstName": "Adrian",
+      "lastName": "Kolgjini",
+      "shortName": "Kol Ad"
+     },
+     "result": {
+      "place": 0,
+      "finishOrder": 9,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 6
+      },
+      "prizeMoney": 2500,
+      "finalOdds": 22.98,
+      "startNumber": 10
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2298
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 519,
+       "maxOdds": 519
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 122,
+       "potentialPayout": {
+        "value": 44062000
+       }
+      }
+     }
+    },
+    {
+     "number": 11,
+     "postPosition": 11,
+     "horse": {
+      "id": 796721,
+      "name": "Gustav Simoni"
+     },
+     "driver": {
+      "firstName": "Tyler",
+      "lastName": "Mifsud",
+      "shortName": "Mif Ty"
+     },
+     "result": {
+      "place": 8,
+      "finishOrder": 8,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 13,
+       "tenths": 1
+      },
+      "prizeMoney": 5000,
+      "finalOdds": 20.85,
+      "startNumber": 11
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 2085
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 393,
+       "maxOdds": 393
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 326,
+       "potentialPayout": {
+        "value": 32074900
+       }
+      }
+     }
+    },
+    {
+     "number": 12,
+     "postPosition": 12,
+     "horse": {
+      "id": 779031,
+      "name": "L'Amiral S.J.S."
+     },
+     "driver": {
+      "firstName": "Joakim",
+      "lastName": "Lövgren",
+      "shortName": "Löv Jo"
+     },
+     "result": {
+      "place": 4,
+      "finishOrder": 4,
+      "kmTime": {
+       "minutes": 1,
+       "seconds": 12,
+       "tenths": 6
+      },
+      "prizeMoney": 22000,
+      "finalOdds": 60.57,
+      "startNumber": 12
+     },
+     "pools": {
+      "vinnare": {
+       "@type": ".VinnareStartPool",
+       "odds": 6057
+      },
+      "plats": {
+       "@type": ".PlatsStartPool",
+       "minOdds": 838,
+       "maxOdds": 838
+      },
+      "V85": {
+       "@type": ".MarkingBetStartPool",
+       "betDistribution": 36,
+       "potentialPayout": {
+        "value": 144943000
+       }
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "currentVersion": 1796887262342,
+ "newBettingSystem": true,
+ "type": "V85"
+}

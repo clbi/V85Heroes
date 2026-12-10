@@ -1,0 +1,79 @@
+{
+ "betType": "V75",
+ "upcoming": [
+  {
+   "id": "V75_2026-12-12_33_5",
+   "newBettingSystem": true,
+   "startTime": "2026-12-12T15:00:00",
+   "tracks": [
+    {
+     "id": 33,
+     "name": "Östersund"
+    }
+   ],
+   "favorites": [
+    {
+     "raceId": "2026-12-12_33_9",
+     "legNumber": 5,
+     "start": {
+      "number": 4,
+      "name": "Tangelo Lane",
+      "distribution": 6000
+     }
+    },
+    {
+     "raceId": "2026-12-12_33_7",
+     "legNumber": 3,
+     "start": {
+      "number": 9,
+      "name": "Brenne Olivia",
+      "distribution": 5700
+     }
+    },
+    {
+     "raceId": "2026-12-12_33_6",
+     "legNumber": 2,
+     "start": {
+      "number": 5,
+      "name": "Satisfiction",
+      "distribution": 4800
+     }
+    }
+   ],
+   "addOns": [
+    "boost"
+   ],
+   "bettable": true
+  }
+ ],
+ "results": [
+  {
+   "id": "V75_2026-12-05_6_5",
+   "tracks": [
+    {
+     "id": 6,
+     "name": "Åby"
+    }
+   ],
+   "totalToWin": 9836157100,
+   "startTime": "2026-12-05T15:00:52",
+   "addOns": [
+    "boost"
+   ]
+  },
+  {
+   "id": "V75_2026-11-28_5_5",
+   "tracks": [
+    {
+     "id": 5,
+     "name": "Solvalla"
+    }
+   ],
+   "totalToWin": 8890032400,
+   "startTime": "2026-11-28T15:02:01",
+   "addOns": [
+    "boost"
+   ]
+  }
+ ]
+}

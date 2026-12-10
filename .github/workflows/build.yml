@@ -1,0 +1,56 @@
+name: Bygg
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Tester
+        run: dotnet test tests/V85Heroes.Core.Tests -c Release
+
+      - name: Publicera portabel exe
+        run: dotnet publish src/V85Heroes.App/V85Heroes.App.csproj -c Release -o publish /p:Version=0.1.${{ github.run_number }}
+
+      - name: Röktest (öppnar alla sidor)
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath publish\V85Heroes.exe -ArgumentList '--smoke-test' -PassThru
+          if (-not $p.WaitForExit(120000)) { $p.Kill(); throw 'Röktestet tog för lång tid' }
+          if ($p.ExitCode -ne 0) { throw "Röktestet misslyckades med kod $($p.ExitCode)" }
+          Write-Host 'Röktest OK'
+
+      - name: Packa zip
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist\V85Heroes | Out-Null
+          Copy-Item publish\V85Heroes.exe dist\V85Heroes\
+          Copy-Item README.md dist\V85Heroes\LASMIG.md
+          Compress-Archive -Path dist\V85Heroes -DestinationPath V85Heroes.zip -Force
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: V85Heroes
+          path: V85Heroes.zip
+
+      - name: Skapa release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "v0.1.${{ github.run_number }}"
+          gh release create $tag V85Heroes.zip --title "V85 Heroes $tag" --notes "Ladda ner V85Heroes.zip, packa upp och starta V85Heroes.exe. Data sparas i mappen data bredvid programmet."

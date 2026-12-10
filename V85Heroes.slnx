@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/V85Heroes.App/V85Heroes.App.csproj" />
+    <Project Path="src/V85Heroes.Core/V85Heroes.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/V85Heroes.Core.Tests/V85Heroes.Core.Tests.csproj" />
+  </Folder>
+</Solution>
