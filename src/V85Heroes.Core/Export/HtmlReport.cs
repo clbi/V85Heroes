@@ -33,7 +33,10 @@ public static class HtmlReport
     {
         var gameList = games.ToList();
         var people = participants.ToList();
-        var results = StatsService.Results(gameList, coupons);
+        var couponList = coupons.ToList();
+        var results = StatsService.Results(gameList, couponList);
+        var details = InsightsService.Details(gameList, couponList, StatsPeriod.AllTime)
+            .ToDictionary(d => (d.Result.GameId, d.Result.ParticipantId));
         var usedGames = results.Select(r => r.GameId).ToHashSet();
 
         var data = new
@@ -54,6 +57,11 @@ public static class HtmlReport
                 win = r.Winnings,
                 correct = r.BestCorrect,
                 legs = r.LegCount,
+                minPay = GameTypes.MinPayingCorrect(r.GameType, r.LegCount),
+                // Valda hästar per avdelning och om någon av dem vann (null = inget resultat).
+                picks = details.TryGetValue((r.GameId, r.ParticipantId), out var d)
+                    ? d.Legs.Select(l => (object)new { n = l.Leg, h = l.Picks, hit = l.Hit, s = l.PickShares.Select(x => Math.Round(x, 1)) }).ToArray()
+                    : Array.Empty<object>(),
             }),
             games = gameList.Where(g => usedGames.Contains(g.Id)).ToDictionary(
                 g => g.Id,
@@ -61,13 +69,19 @@ public static class HtmlReport
                 {
                     payouts = g.Payouts.ToDictionary(p => p.Key.ToString(CultureInfo.InvariantCulture), p => p.Value),
                     winners = g.Legs.Select(l => string.Join("/", l.Winners)).ToArray(),
+                    // Vinnarens namn och andel av insatsen (procent) per avdelning.
+                    win = g.Legs.Select(l =>
+                    {
+                        var w = l.Starters.FirstOrDefault(s => l.Winners.Contains(s.Number));
+                        return new { name = w?.HorseName ?? "", pct = w?.BetDistribution };
+                    }).ToArray(),
                 }),
         };
 
         // Standardkodningen skriver <, > och & som \u003C osv., så ingen sträng kan avsluta script-taggen.
         var json = JsonSerializer.Serialize(data);
 
-        var report = StatsService.Build(gameList, coupons, people, StatsPeriod.AllTime);
+        var report = StatsService.Build(gameList, couponList, people, StatsPeriod.AllTime);
         var title = $"{groupName} – statistik";
 
         return Template()

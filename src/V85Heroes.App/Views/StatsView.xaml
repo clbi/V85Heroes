@@ -61,7 +61,10 @@
 
             <Border Style="{StaticResource Card}">
                 <StackPanel>
-                    <TextBlock Text="Topplista" Style="{StaticResource H2}" />
+                    <DockPanel>
+                        <TextBlock DockPanel.Dock="Right" Text="Klicka på en deltagare för detaljer" Style="{StaticResource Muted}" VerticalAlignment="Center" />
+                        <TextBlock Text="Topplista" Style="{StaticResource H2}" />
+                    </DockPanel>
                     <Grid Margin="0,0,0,4">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="32" />
@@ -74,7 +77,7 @@
                             <ColumnDefinition Width="*" />
                             <ColumnDefinition Width="*" />
                         </Grid.ColumnDefinitions>
-                        <TextBlock Grid.Column="1" Text="Deltagare" Style="{StaticResource Muted}" />
+                        <TextBlock Grid.Column="1" Text="Deltagare" Style="{StaticResource Muted}" Margin="4,0,0,0" />
                         <TextBlock Grid.Column="2" Text="Omgångar" Style="{StaticResource Muted}" HorizontalAlignment="Right" />
                         <TextBlock Grid.Column="3" Text="Insats" Style="{StaticResource Muted}" HorizontalAlignment="Right" />
                         <TextBlock Grid.Column="4" Text="Vinst" Style="{StaticResource Muted}" HorizontalAlignment="Right" />
@@ -86,7 +89,9 @@
                     <ItemsControl x:Name="Table">
                         <ItemsControl.ItemTemplate>
                             <DataTemplate>
-                                <Border BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,1,0,0" Padding="0,7">
+                                <Border BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,1,0,0" Padding="4,7"
+                                        Background="{Binding RowBrush}" Cursor="Hand" Tag="{Binding Id}"
+                                        MouseLeftButtonUp="Participant_Click" ToolTip="Klicka för att borra ned">
                                     <Grid>
                                         <Grid.ColumnDefinitions>
                                             <ColumnDefinition Width="32" />
@@ -112,6 +117,145 @@
                                         <TextBlock Grid.Column="7" Text="{Binding Avg}" HorizontalAlignment="Right" />
                                         <TextBlock Grid.Column="8" Text="{Binding AllCorrect}" HorizontalAlignment="Right" />
                                     </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Fler siffror" Style="{StaticResource H2}" />
+                    <Grid Margin="0,0,0,4">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="Deltagare" Style="{StaticResource Muted}" Margin="4,0,0,0" />
+                        <TextBlock Grid.Column="1" Text="Träff/avd" Style="{StaticResource Muted}" HorizontalAlignment="Right" ToolTip="Andel avdelningar där någon av ens hästar vann" />
+                        <TextBlock Grid.Column="2" Text="Spikar" Style="{StaticResource Muted}" HorizontalAlignment="Right" ToolTip="Spikar som satt av alla spikar" />
+                        <TextBlock Grid.Column="3" Text="Spelstil" Style="{StaticResource Muted}" HorizontalAlignment="Right" ToolTip="Snittandel av insatsen på de hästar man valt" />
+                        <TextBlock Grid.Column="4" Text="Skrällar" Style="{StaticResource Muted}" HorizontalAlignment="Right" ToolTip="Vinnare under 10 % som man hade med" />
+                        <TextBlock Grid.Column="5" Text="Vinstsvit" Style="{StaticResource Muted}" HorizontalAlignment="Right" ToolTip="Längsta svit av omgångar i rad med vinst" />
+                        <TextBlock Grid.Column="6" Text="Torka nu" Style="{StaticResource Muted}" HorizontalAlignment="Right" ToolTip="Omgångar sedan senaste vinsten" />
+                        <TextBlock Grid.Column="7" Text="Nära ögat" Style="{StaticResource Muted}" HorizontalAlignment="Right" ToolTip="Omgångar ett rätt från vinst eller ett rätt från alla rätt" />
+                    </Grid>
+                    <ItemsControl x:Name="MoreTable">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,1,0,0" Padding="4,7"
+                                        Background="{Binding RowBrush}" Cursor="Hand" Tag="{Binding Id}"
+                                        MouseLeftButtonUp="Participant_Click" ToolTip="Klicka för att borra ned">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="2*" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel Orientation="Horizontal">
+                                            <Ellipse Width="12" Height="12" Fill="{Binding Brush}" Margin="0,0,8,0" />
+                                            <TextBlock Text="{Binding Name}" FontWeight="SemiBold" />
+                                        </StackPanel>
+                                        <TextBlock Grid.Column="1" Text="{Binding HitRate}" HorizontalAlignment="Right" />
+                                        <TextBlock Grid.Column="2" Text="{Binding Spikes}" HorizontalAlignment="Right" />
+                                        <TextBlock Grid.Column="3" Text="{Binding Style}" HorizontalAlignment="Right" />
+                                        <TextBlock Grid.Column="4" Text="{Binding Upsets}" HorizontalAlignment="Right" />
+                                        <TextBlock Grid.Column="5" Text="{Binding Streak}" HorizontalAlignment="Right" />
+                                        <TextBlock Grid.Column="6" Text="{Binding Dry}" HorizontalAlignment="Right" />
+                                        <TextBlock Grid.Column="7" Text="{Binding Near}" HorizontalAlignment="Right" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </Border>
+
+            <Border x:Name="DetailCard" Style="{StaticResource Card}">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                        <Ellipse x:Name="DetailDot" Width="14" Height="14" Margin="0,0,10,0" VerticalAlignment="Center" />
+                        <TextBlock x:Name="DetailTitle" Style="{StaticResource H2}" Margin="0" />
+                        <TextBlock Text="Byt deltagare" Style="{StaticResource Muted}" VerticalAlignment="Center" Margin="20,0,8,0" />
+                        <ComboBox x:Name="DetailPicker" DisplayMemberPath="Name" SelectionChanged="DetailPicker_SelectionChanged" MinWidth="140" />
+                    </StackPanel>
+                    <ItemsControl x:Name="DetailTiles">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Background="{StaticResource CardAltBrush}" CornerRadius="8" Padding="12,8" Margin="0,0,8,8" Width="196" ToolTip="{Binding Tip}">
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Label}" Style="{StaticResource Muted}" />
+                                        <TextBlock Text="{Binding Value}" FontSize="20" FontWeight="Bold" Foreground="{Binding Brush}" TextTrimming="CharacterEllipsis" />
+                                        <TextBlock Text="{Binding Sub}" Style="{StaticResource Muted}" TextTrimming="CharacterEllipsis" />
+                                    </StackPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <Grid Margin="0,8,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Margin="0,0,12,0">
+                            <TextBlock Text="Träff per avdelning" FontWeight="SemiBold" Margin="0,0,0,6" />
+                            <charts:BarChart x:Name="LegHitBars" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1">
+                            <TextBlock Text="Antal rätt per omgång" FontWeight="SemiBold" Margin="0,0,0,6" />
+                            <charts:BarChart x:Name="CorrectBars" />
+                        </StackPanel>
+                    </Grid>
+                    <TextBlock Text="Omgång för omgång" FontWeight="SemiBold" Margin="0,12,0,2" />
+                    <TextBlock Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,6"
+                               Text="Grönt = någon av dina hästar vann avdelningen, rött = miss. Siffrorna överst är dina hästar, nedanför står vinnaren och hur stor andel av insatsen den hade." />
+                    <ItemsControl x:Name="DetailGames">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,1,0,0" Padding="0,8">
+                                    <StackPanel>
+                                        <DockPanel>
+                                            <TextBlock DockPanel.Dock="Right" Text="{Binding Money}" Foreground="{Binding MoneyBrush}" FontWeight="SemiBold" />
+                                            <TextBlock Text="{Binding Title}" FontWeight="SemiBold" />
+                                        </DockPanel>
+                                        <TextBlock Text="{Binding Sub}" Style="{StaticResource Muted}" TextWrapping="Wrap" />
+                                        <ItemsControl ItemsSource="{Binding Legs}" Margin="0,6,0,0">
+                                            <ItemsControl.ItemsPanel>
+                                                <ItemsPanelTemplate>
+                                                    <WrapPanel />
+                                                </ItemsPanelTemplate>
+                                            </ItemsControl.ItemsPanel>
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate>
+                                                    <Border Background="{Binding Background}" BorderBrush="{Binding Edge}" BorderThickness="1" CornerRadius="6"
+                                                            Padding="8,4" Margin="0,0,6,6" Width="122" ToolTip="{Binding Tip}">
+                                                        <StackPanel>
+                                                            <TextBlock FontSize="12" Foreground="{StaticResource MutedBrush}" Text="{Binding Header}" />
+                                                            <TextBlock FontWeight="SemiBold" Text="{Binding Picks}" TextTrimming="CharacterEllipsis" />
+                                                            <TextBlock FontSize="12" Text="{Binding Winner}" TextTrimming="CharacterEllipsis" />
+                                                        </StackPanel>
+                                                    </Border>
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </ItemsControl>
+                                    </StackPanel>
                                 </Border>
                             </DataTemplate>
                         </ItemsControl.ItemTemplate>

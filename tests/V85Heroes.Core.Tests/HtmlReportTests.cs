@@ -35,6 +35,22 @@ public class HtmlReportTests
     }
 
     [Fact]
+    public void Contains_picks_per_leg_for_drill_down()
+    {
+        var html = Generate(out _);
+        // Avdelning 8: spik på 4, vinnaren var 5.
+        Assert.Contains("{\"n\":8,\"h\":[4],\"hit\":false", html);
+        Assert.Contains("\"minPay\":5", html);
+        Assert.Contains("\"win\":[{\"name\":", html);
+        Assert.Contains("id=\"detailcard\"", html);
+
+        var (games, coupons) = StatsServiceTests.Data();
+        var full = HtmlReport.Generate("Exempel", games, coupons, new[] { StatsServiceTests.Anna, StatsServiceTests.Bosse }, DateTimeOffset.Now);
+        var dir = Environment.GetEnvironmentVariable("V85_REPORT_OUT");
+        if (!string.IsNullOrEmpty(dir)) File.WriteAllText(Path.Combine(dir, "report.html"), full);
+    }
+
+    [Fact]
     public void Names_cannot_break_out_of_script_or_markup()
     {
         var html = Generate(out _);

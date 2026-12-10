@@ -5,15 +5,15 @@ namespace V85Heroes.Core.Tests;
 
 public class StatsServiceTests
 {
-    private static readonly Participant Anna = new() { Name = "Anna" };
-    private static readonly Participant Bosse = new() { Name = "Bosse" };
+    internal static readonly Participant Anna = new() { Name = "Anna" };
+    internal static readonly Participant Bosse = new() { Name = "Bosse" };
 
     private static Coupon C(Participant p, Game g, decimal price, params int[][] legs) => new()
     {
         ParticipantId = p.Id, GameId = g.Id, RowPrice = price, Legs = legs.Select(l => l.ToList()).ToList(),
     };
 
-    private static (Game[] games, Coupon[] coupons) Data()
+    internal static (Game[] games, Coupon[] coupons) Data()
     {
         var v85 = TestData.V85Jagersro();   // november
         var v75 = TestData.V75Results();    // december
