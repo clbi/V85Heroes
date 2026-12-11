@@ -42,6 +42,18 @@ svg text{fill:var(--muted);font-size:11px}
 .game b{font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{background:var(--alt);border-radius:999px;padding:3px 10px;font-size:13px}
+.legs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.leg{width:122px;border-radius:6px;padding:4px 8px;border:1px solid var(--border);background:var(--alt);font-size:13px}
+.leg.hit{background:#143d2b;border-color:var(--good)}.leg.miss{background:#451a1f;border-color:var(--bad)}
+.leg .h{color:var(--muted);font-size:12px}.leg .p{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.leg .w{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin-bottom:12px}
+.mini div.t{background:var(--alt);border-radius:8px;padding:8px 12px}
+.mini .v{font-size:20px;font-weight:700}
+.mini .muted{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--alt)}tr.sel td{background:var(--alt)}
+.dhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+.dhead h2{margin:0}
+h3{font-size:15px;margin:12px 0 6px}
 footer{margin-top:24px;text-align:center}
 </style>
 </head>
@@ -63,7 +75,9 @@ footer{margin-top:24px;text-align:center}
     <div class="card"><h2>Netto per deltagare</h2><div id="bars"></div></div>
     <div class="card"><h2>Netto över tid</h2><div id="line"></div><div class="legend" id="legend"></div></div>
   </div>
-  <div class="card"><h2>Topplista</h2><div class="tablewrap"><table id="table"></table></div></div>
+  <div class="card"><h2>Topplista <span class="muted" style="font-weight:400">· klicka på en deltagare för detaljer</span></h2><div class="tablewrap"><table id="table"></table></div></div>
+  <div class="card"><h2>Fler siffror</h2><div class="tablewrap"><table id="more"></table></div><p class="muted">Träff/avd = andel avdelningar där någon av ens hästar vann. Spelstil = snittandel av insatsen på de hästar man valt. Skrällar = vinnare under 10 % som man hade med. Nära ögat = ett rätt från vinst eller från alla rätt.</p></div>
+  <div class="card" id="detailcard"><div class="dhead"><i class="dot" id="ddot"></i><h2 id="dtitle"></h2><select id="dpick"></select></div><div id="detail"></div></div>
   <div class="card"><h2>Månad för månad</h2><div class="tablewrap"><table id="months"></table></div></div>
   <div class="card"><h2>Omgångar</h2><div id="games"></div></div>
 </div>
@@ -140,7 +154,11 @@ function render(){
 
   bars(played);
   line(rs, played);
+  var ins=played.map(function(s){ return insights(rs,s.p); });
+  if(!ins.some(function(i){return i.p.id===selected;})) selected=ins.length?ins.slice().sort(function(a,b){return b.net-a.net;})[0].p.id:null;
   table(st);
+  more(ins);
+  detail(ins);
   monthTable(rs);
   games(rs);
 }
@@ -213,9 +231,9 @@ function table(st){
   });
   var h='<tr>'+cols.map(function(c){ return '<th data-k="'+(c[1]||"")+'" class="'+(c[1]===sortKey?"sorted"+(sortAsc?" asc":""):"")+'">'+c[0]+'</th>'; }).join("")+'</tr>';
   st.forEach(function(s,i){
-    h+='<tr><td>'+(i+1)+'</td><td><i class="dot" style="background:'+s.p.color+'"></i><b>'+esc(s.p.name)+'</b></td><td>'+s.games+'</td><td>'+kr(s.cost)+'</td><td>'+kr(s.win)+'</td><td class="'+cls(s.net)+'"><b>'+signed(s.net)+'</b></td><td>'+(s.ret===null?"–":Math.round(s.ret)+" %")+'</td><td>'+(s.games?s.avg.toLocaleString("sv-SE",{minimumFractionDigits:1,maximumFractionDigits:1}):"–")+'</td><td>'+(s.games?s.best+" rätt":"–")+'</td><td>'+(s.big?kr(s.big):"–")+'</td></tr>';
+    h+='<tr class="click'+(s.p.id===selected?" sel":"")+'" data-id="'+s.p.id+'"><td>'+(i+1)+'</td><td><i class="dot" style="background:'+s.p.color+'"></i><b>'+esc(s.p.name)+'</b></td><td>'+s.games+'</td><td>'+kr(s.cost)+'</td><td>'+kr(s.win)+'</td><td class="'+cls(s.net)+'"><b>'+signed(s.net)+'</b></td><td>'+(s.ret===null?"–":Math.round(s.ret)+" %")+'</td><td>'+(s.games?s.avg.toLocaleString("sv-SE",{minimumFractionDigits:1,maximumFractionDigits:1}):"–")+'</td><td>'+(s.games?s.best+" rätt":"–")+'</td><td>'+(s.big?kr(s.big):"–")+'</td></tr>';
   });
-  var t=document.getElementById("table"); t.innerHTML=h;
+  var t=document.getElementById("table"); t.innerHTML=h; clickRows(t);
   Array.prototype.forEach.call(t.querySelectorAll("th"),function(th){ var k=th.getAttribute("data-k"); if(!k) return; th.onclick=function(){ if(sortKey===k) sortAsc=!sortAsc; else { sortKey=k; sortAsc=k==="name"; } table(st); }; });
 }
 
@@ -245,6 +263,117 @@ function games(rs){
     }).join("");
     return '<div class="game"><b>'+esc(r0.type)+' '+longDate(r0.date)+'</b> · '+esc(r0.track)+'<div class="muted">'+(g.winners?"Rätt rad: "+g.winners.join("-")+" · ":"")+pay+'</div><div class="chips">'+chips+'</div></div>';
   }).join("");
+}
+
+// Fördjupning per deltagare
+var selected=null;
+function pct(v){ return v===null||v===undefined?"–":Math.round(v)+" %"; }
+function one(v){ return (Math.round(v*10)/10).toLocaleString("sv-SE"); }
+function insights(rs,p){
+  var mine=rs.filter(function(r){return r.p===p.id;}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:(a.game<b.game?-1:1);});
+  var o={p:p,games:mine,legs:0,hits:0,byLeg:[],hist:[],sp:0,spHit:0,shares:[],upset:null,ups:0,lw:0,ld:0,dry:0,best:null,worst:null,near1:0,nearAll:0,cost:0,win:0,rows:0,months:{}};
+  var run=0;
+  mine.forEach(function(r){
+    var g=D.games[r.game]||{};
+    var net=r.win-r.cost; o.cost+=r.cost; o.win+=r.win; o.rows+=r.rows;
+    (r.picks||[]).forEach(function(l){
+      o.shares=o.shares.concat(l.s||[]);
+      if(l.hit===null||l.hit===undefined) return;
+      o.legs++; if(l.hit) o.hits++;
+      var b=o.byLeg[l.n-1]=o.byLeg[l.n-1]||[0,0]; b[1]++; if(l.hit) b[0]++;
+      if(l.h.length===1){ o.sp++; if(l.hit) o.spHit++; }
+      var w=g.win&&g.win[l.n-1];
+      if(l.hit&&w&&w.pct!==null&&w.pct!==undefined){ if(!o.upset||w.pct<o.upset.pct) o.upset={pct:w.pct,name:w.name,r:r,n:l.n}; if(w.pct<10) o.ups++; }
+    });
+    o.hist[r.correct]=(o.hist[r.correct]||0)+1;
+    if(r.win>0){ run++; o.dry=0; } else { o.dry++; run=0; }
+    o.lw=Math.max(o.lw,run); o.ld=Math.max(o.ld,o.dry);
+    if(!o.best||net>o.best.win-o.best.cost) o.best=r;
+    if(!o.worst||net<o.worst.win-o.worst.cost) o.worst=r;
+    if(r.win===0&&r.correct===r.minPay-1) o.near1++;
+    if(r.legs>0&&r.correct===r.legs-1) o.nearAll++;
+    var mk=r.date.slice(0,7); o.months[mk]=(o.months[mk]||0)+net;
+  });
+  o.net=o.win-o.cost;
+  o.hitRate=o.legs?o.hits/o.legs*100:null;
+  o.avgShare=o.shares.length?o.shares.reduce(function(a,b){return a+b;},0)/o.shares.length:null;
+  o.style=o.avgShare===null?"–":o.avgShare>=25?"Favoritspelare":o.avgShare<14?"Skrällspelare":"Blandat";
+  var mks=Object.keys(o.months);
+  o.bestMonth=mks.length?mks.reduce(function(a,b){return o.months[b]>o.months[a]?b:a;}):null;
+  o.worstMonth=mks.length?mks.reduce(function(a,b){return o.months[b]<o.months[a]?b:a;}):null;
+  return o;
+}
+function monthName(k){ return months[+k.slice(5)-1]+" "+k.slice(0,4); }
+function gname(r){ return r.type+" "+dateText(r.date); }
+function clickRows(t){
+  Array.prototype.forEach.call(t.querySelectorAll("tr[data-id]"),function(tr){ tr.onclick=function(){ selected=tr.getAttribute("data-id"); render(); document.getElementById("detailcard").scrollIntoView({behavior:"smooth",block:"start"}); }; });
+}
+function more(ins){
+  var t=document.getElementById("more");
+  if(!ins.length){ t.innerHTML='<tr><td class="muted">Ingen data för perioden.</td></tr>'; return; }
+  var h='<tr><th></th><th>Deltagare</th><th>Träff/avd</th><th>Spikar</th><th>Spelstil</th><th>Skrällar</th><th>Vinstsvit</th><th>Torka nu</th><th>Nära ögat</th></tr>';
+  ins.slice().sort(function(a,b){return (b.hitRate||0)-(a.hitRate||0);}).forEach(function(o){
+    h+='<tr class="click'+(o.p.id===selected?" sel":"")+'" data-id="'+o.p.id+'"><td></td><td><i class="dot" style="background:'+o.p.color+'"></i><b>'+esc(o.p.name)+'</b></td><td>'+pct(o.hitRate)+'</td><td>'+(o.sp?o.spHit+"/"+o.sp:"–")+'</td><td>'+o.style+(o.avgShare===null?"":" ("+Math.round(o.avgShare)+" %)")+'</td><td>'+o.ups+'</td><td>'+o.lw+'</td><td>'+o.dry+'</td><td>'+(o.near1+o.nearAll)+'</td></tr>';
+  });
+  t.innerHTML=h; clickRows(t);
+}
+function hbars(items,color){
+  if(!items.length) return '<p class="muted">Ingen data.</p>';
+  var W=420,rowH=28,L=96,R=70,H=items.length*rowH+4;
+  var max=Math.max.apply(null,items.map(function(i){return i[1];})); if(max<=0) max=1;
+  var svg='<svg viewBox="0 0 '+W+' '+H+'">';
+  items.forEach(function(it,i){
+    var y=i*rowH+2, w=Math.max(2,it[1]/max*(W-L-R));
+    svg+='<text x="0" y="'+(y+17)+'" style="fill:#e2e8f0;font-size:13px">'+esc(it[0])+'</text>';
+    svg+='<rect x="'+L+'" y="'+(y+4)+'" width="'+w+'" height="'+(rowH-10)+'" rx="3" fill="'+color+'"/>';
+    svg+='<text x="'+(L+w+8)+'" y="'+(y+17)+'" style="fill:#e2e8f0;font-size:13px">'+esc(it[2])+'</text>';
+  });
+  return svg+'</svg>';
+}
+function detail(ins){
+  var card=document.getElementById("detailcard"), pick=document.getElementById("dpick");
+  var o=ins.filter(function(i){return i.p.id===selected;})[0];
+  if(!o){ card.style.display="none"; return; }
+  card.style.display="block";
+  document.getElementById("ddot").style.background=o.p.color;
+  document.getElementById("dtitle").textContent="Detaljer: "+o.p.name;
+  pick.innerHTML=ins.map(function(i){ return '<option value="'+i.p.id+'"'+(i.p.id===selected?" selected":"")+'>'+esc(i.p.name)+'</option>'; }).join("");
+  pick.onchange=function(){ selected=pick.value; render(); };
+  function tile(l,v,sub,c,tip){ return '<div class="t" title="'+esc(tip||"")+'"><div class="muted">'+l+'</div><div class="v '+(c||"")+'">'+v+'</div><div class="muted">'+sub+'</div></div>'; }
+  var u=o.upset;
+  var h='<div class="mini">'
+    +tile("Träff per avdelning",pct(o.hitRate),o.hits+" av "+o.legs+" avdelningar","","Andel avdelningar där någon av hästarna vann")
+    +tile("Spikar",o.sp?o.spHit+" av "+o.sp:"–",o.sp?Math.round(o.spHit/o.sp*100)+" % satt":"inga spikar","","Avdelningar med bara en häst")
+    +tile("Spelstil",o.style,o.avgShare===null?"":"hästarna har i snitt "+Math.round(o.avgShare)+" % av insatsen","","Över 25 % = favoritspelare, under 14 % = skrällspelare")
+    +tile("Största skräll",u?one(u.pct)+" %":"–",u?esc(u.name)+", "+gname(u.r)+" avd "+u.n:"ingen ännu","","Minst spelade vinnaren som var med. Skrällar under 10 %: "+o.ups)
+    +tile("Bästa omgång",o.best?signed(o.best.win-o.best.cost):"–",o.best?gname(o.best)+", "+o.best.correct+" rätt":"",o.best?cls(o.best.win-o.best.cost):"")
+    +tile("Sämsta omgång",o.worst?signed(o.worst.win-o.worst.cost):"–",o.worst?gname(o.worst)+", "+o.worst.correct+" rätt":"",o.worst?cls(o.worst.win-o.worst.cost):"")
+    +tile("Bästa månad",o.bestMonth?signed(o.months[o.bestMonth]):"–",o.bestMonth?monthName(o.bestMonth):"",o.bestMonth?cls(o.months[o.bestMonth]):"")
+    +tile("Sämsta månad",o.worstMonth?signed(o.months[o.worstMonth]):"–",o.worstMonth?monthName(o.worstMonth):"",o.worstMonth?cls(o.months[o.worstMonth]):"")
+    +tile("Vinstsvit",o.lw+" i rad","längsta torka "+o.ld+", nu "+o.dry,"","Flest omgångar i rad med vinst, och flest i rad utan")
+    +tile("Nära ögat",(o.near1+o.nearAll)+"",o.near1+" från vinst · "+o.nearAll+" från alla rätt","","Ett rätt till hade gett vinst, eller alla rätt")
+    +tile("Snitt per omgång",kr(Math.round(o.cost/o.games.length*100)/100),Math.round(o.rows/o.games.length)+" rader")
+    +'</div>';
+  var legItems=[]; for(var i=0;i<o.byLeg.length;i++){ var b=o.byLeg[i]; legItems.push(["Avdelning "+(i+1),b?b[0]/b[1]*100:0,b?Math.round(b[0]/b[1]*100)+" %":"–"]); }
+  var histItems=[], minK=o.hist.findIndex(function(c){return c>0;});
+  for(var k=o.hist.length-1;k>=Math.max(0,minK);k--){ var c=o.hist[k]||0; histItems.push([k+" rätt",c,c===1?"1 gång":c+" ggr"]); }
+  h+='<div class="grid2"><div><h3>Träff per avdelning</h3>'+hbars(legItems,o.p.color)+'</div><div><h3>Antal rätt per omgång</h3>'+hbars(histItems,o.p.color)+'</div></div>';
+  h+='<h3>Omgång för omgång</h3><p class="muted">Grönt = någon av hästarna vann avdelningen, rött = miss. Överst står valda hästar, under vinnaren och hur stor andel av insatsen den hade.</p>';
+  o.games.slice().reverse().forEach(function(r){
+    var g=D.games[r.game]||{}, net=r.win-r.cost;
+    var note=r.correct===r.legs?" · ALLA RÄTT!":(r.win===0&&r.correct===r.minPay-1)?" · ett rätt från vinst!":r.correct===r.legs-1?" · ett rätt från alla rätt!":"";
+    h+='<div class="game"><b>'+esc(r.type)+' '+longDate(r.date)+'</b> · '+esc(r.track)+' <b class="'+cls(net)+'" style="float:right">'+signed(net)+'</b>';
+    h+='<div class="muted">'+r.correct+' av '+r.legs+' rätt · '+r.rows+' rader för '+kr(r.cost)+' · vinst '+kr(r.win)+note+'</div><div class="legs">';
+    (r.picks||[]).forEach(function(l){
+      var ws=(g.winners||[])[l.n-1]||"", w=(g.win||[])[l.n-1]||{};
+      var c=l.hit===true?"hit":l.hit===false?"miss":"";
+      var share=w.pct===null||w.pct===undefined?"":" · "+one(w.pct)+" %";
+      var tip=ws?"Vinnare: "+ws+" "+(w.name||"")+(share?" ("+one(w.pct)+" % av insatsen)":"")+(l.hit&&w.pct<10?"<br>Skräll som hittades!":""):"Inget resultat";
+      h+='<div class="leg '+c+'" data-tip="'+esc(esc(tip).replace(/&lt;br&gt;/g,"<br>"))+'"><div class="h">Avd '+l.n+(l.h.length===1?" · spik":" · "+l.h.length+" hästar")+'</div><div class="p">'+l.h.join(", ")+'</div><div class="w">'+(ws?(l.hit?"✓ ":"✗ ")+esc(ws)+share:"inget resultat")+'</div></div>';
+    });
+    h+='</div></div>';
+  });
+  document.getElementById("detail").innerHTML=h;
 }
 
 // Tooltips
